@@ -126,9 +126,10 @@
         "8632"
       ],
       "letras": "DGVY",
-      "validado": false,
+      "validado": true,
       "fuentes": [
-        "A"
+        "A",
+        "B"
       ]
     }
   ],
@@ -137,5 +138,5 @@
     "A",
     "B"
   ],
-  "generado": "2026-11-28T18:15:16-03:00"
+  "generado": "2026-11-28T18:45:20-03:00"
 }
