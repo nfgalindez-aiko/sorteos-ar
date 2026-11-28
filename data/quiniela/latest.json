@@ -120,6 +120,12 @@
           "hora": "15:00",
           "cabeza": "4248",
           "validado": true
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "7444",
+          "validado": false
         }
       ]
     },
@@ -198,9 +204,15 @@
           "hora": "15:00",
           "cabeza": "4483",
           "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "3843",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-11-28T18:15:18-03:00"
+  "generado": "2026-11-28T18:30:18-03:00"
 }
