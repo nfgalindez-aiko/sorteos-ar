@@ -158,9 +158,10 @@
         "0109"
       ],
       "letras": null,
-      "validado": false,
+      "validado": true,
       "fuentes": [
-        "A"
+        "A",
+        "B"
       ]
     }
   ],
@@ -169,5 +170,5 @@
     "A",
     "B"
   ],
-  "generado": "2026-11-28T21:10:21-03:00"
+  "generado": "2026-11-28T21:40:20-03:00"
 }
