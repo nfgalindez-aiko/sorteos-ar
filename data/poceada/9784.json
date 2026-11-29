@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9784,
+  "fecha": "2026-11-28",
+  "numeros": [
+    "06",
+    "11",
+    "16",
+    "17",
+    "25",
+    "29",
+    "36",
+    "44",
+    "49",
+    "50",
+    "54",
+    "57",
+    "65",
+    "68",
+    "70",
+    "78",
+    "80",
+    "83",
+    "87",
+    "91"
+  ],
+  "letras": "LRYZ",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 979576458
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 3744155
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 18,
+      "premio": 121338
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 208,
+      "premio": 1700
+    }
+  ],
+  "proximo": {
+    "sorteo": 9785,
+    "fecha": "2026-11-30",
+    "pozo": 1007900000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-11-28T21:30:19-03:00"
+}

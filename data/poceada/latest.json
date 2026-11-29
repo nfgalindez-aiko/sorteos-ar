@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9783,
-  "fecha": "2026-11-27",
+  "sorteo": 9784,
+  "fecha": "2026-11-28",
   "numeros": [
     "06",
-    "10",
-    "18",
-    "19",
-    "23",
+    "11",
+    "16",
+    "17",
     "25",
-    "30",
-    "31",
-    "37",
+    "29",
+    "36",
     "44",
-    "48",
-    "55",
-    "59",
+    "49",
+    "50",
+    "54",
+    "57",
     "65",
-    "72",
-    "74",
-    "82",
+    "68",
+    "70",
+    "78",
+    "80",
     "83",
-    "94",
-    "95"
+    "87",
+    "91"
   ],
-  "letras": "AEPS",
+  "letras": "LRYZ",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 962518870
+      "premio": 979576458
     },
     {
       "aciertos": 7,
-      "ganadores": 1,
-      "premio": 3326373
+      "ganadores": 0,
+      "premio": 3744155
     },
     {
       "aciertos": 6,
-      "ganadores": 23,
-      "premio": 84365
+      "ganadores": 18,
+      "premio": 121338
     },
     {
       "aciertos": 5,
-      "ganadores": 232,
+      "ganadores": 208,
       "premio": 1700
     }
   ],
   "proximo": {
-    "sorteo": 9784,
-    "fecha": "2026-11-28",
-    "pozo": 984400000
+    "sorteo": 9785,
+    "fecha": "2026-11-30",
+    "pozo": 1007900000
   },
-  "validado": true,
+  "validado": false,
   "fuentes": [
     "A",
-    "ciudad-nocturna(A+B)"
+    "ciudad-nocturna"
   ],
-  "generado": "2026-11-27T21:45:59-03:00"
+  "generado": "2026-11-28T21:30:19-03:00"
 }
