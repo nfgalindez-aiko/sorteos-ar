@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "uruguay",
+  "nombre": "Montevideo (Uruguay)",
+  "digitos": 3,
+  "fecha": "2026-11-28",
+  "turnos": [
+    {
+      "turno": "nocturna",
+      "hora": "21:00",
+      "numeros": [
+        "710",
+        "850",
+        "136",
+        "131",
+        "120",
+        "291",
+        "227",
+        "911",
+        "274",
+        "703",
+        "067",
+        "366",
+        "708",
+        "074",
+        "408",
+        "827",
+        "688",
+        "217",
+        "116",
+        "693"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-11-28T21:25:24-03:00"
+}
