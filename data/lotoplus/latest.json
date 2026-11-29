@@ -1,70 +1,70 @@
 {
   "juego": "lotoplus",
-  "sorteo": 3938,
-  "fecha": "2026-11-25",
+  "sorteo": 3939,
+  "fecha": "2026-11-28",
   "modalidades": {
     "tradicional": {
       "numeros": [
-        6,
+        0,
         7,
-        13,
         21,
-        28,
-        30
+        23,
+        42,
+        45
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 4828656489
+          "premio": 4878300293
         },
         {
           "aciertos": 5,
-          "ganadores": 20,
-          "premio": 801831
+          "ganadores": 0,
+          "premio": 0
         },
         {
           "aciertos": 4,
-          "ganadores": 689,
-          "premio": 4655
+          "ganadores": 0,
+          "premio": 0
         }
       ]
     },
     "match": {
       "numeros": [
-        2,
-        3,
-        4,
-        11,
-        12,
-        20
+        0,
+        16,
+        22,
+        23,
+        33,
+        39
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 2696557115
+          "premio": 2746200919
         },
         {
           "aciertos": 5,
-          "ganadores": 10,
-          "premio": 1603663
+          "ganadores": 0,
+          "premio": 0
         },
         {
           "aciertos": 4,
-          "ganadores": 701,
-          "premio": 4575
+          "ganadores": 0,
+          "premio": 0
         }
       ]
     },
     "desquite": {
       "numeros": [
-        0,
-        4,
-        7,
+        2,
+        5,
         11,
-        33,
-        43
+        36,
+        39,
+        40
       ],
       "premios": [
         {
@@ -76,39 +76,32 @@
     },
     "sale_o_sale": {
       "numeros": [
-        0,
+        5,
         9,
-        14,
-        28,
-        29,
-        44
+        10,
+        22,
+        40,
+        45
       ],
       "premios": [
         {
           "aciertos": 5,
-          "ganadores": 2,
-          "premio": 20653240
+          "ganadores": 3,
+          "premio": 18656667
         }
       ]
     }
   },
-  "numero_plus": 0,
+  "numero_plus": 6,
   "pozo_extra": null,
   "proximo": {
-    "sorteo": 3939,
-    "fecha": "2026-11-28",
-    "pozo": 23156000000
+    "sorteo": 3940,
+    "fecha": "2026-12-02",
+    "pozo": 0
   },
-  "validado": true,
+  "validado": false,
   "fuentes": [
-    "A",
-    "B"
+    "A"
   ],
-  "premios_incompletos": [
-    "modalidades.match.premios.5",
-    "modalidades.match.premios.4",
-    "modalidades.tradicional.premios.5",
-    "modalidades.tradicional.premios.4"
-  ],
-  "generado": "2026-11-25T22:31:07-03:00"
+  "generado": "2026-11-28T22:15:20-03:00"
 }
