@@ -12,6 +12,12 @@
           "hora": "10:15",
           "cabeza": "5868",
           "validado": false
+        },
+        {
+          "turno": "primera",
+          "hora": "12:00",
+          "cabeza": "6676",
+          "validado": true
         }
       ]
     },
@@ -45,7 +51,7 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "1909",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -65,7 +71,7 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "5848",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -114,9 +120,15 @@
           "hora": "10:15",
           "cabeza": "4123",
           "validado": false
+        },
+        {
+          "turno": "primera",
+          "hora": "12:00",
+          "cabeza": "8031",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-11-30T12:15:32-03:00"
+  "generado": "2026-11-30T12:30:35-03:00"
 }
