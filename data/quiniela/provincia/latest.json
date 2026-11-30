@@ -62,15 +62,17 @@
         "8522"
       ],
       "letras": null,
-      "validado": false,
+      "validado": true,
       "fuentes": [
-        "A"
+        "A",
+        "B"
       ]
     }
   ],
   "validado": false,
   "fuentes": [
-    "A"
+    "A",
+    "B"
   ],
-  "generado": "2026-11-30T12:45:38-03:00"
+  "generado": "2026-11-30T13:00:34-03:00"
 }
