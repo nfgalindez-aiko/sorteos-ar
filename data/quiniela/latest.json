@@ -44,6 +44,12 @@
           "hora": "12:00",
           "cabeza": "0628",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "2182",
+          "validado": false
         }
       ]
     },
@@ -103,12 +109,12 @@
       "provincia": "uruguay",
       "nombre": "Montevideo (Uruguay)",
       "digitos": 3,
-      "fecha": "2026-11-28",
+      "fecha": "2026-11-30",
       "turnos": [
         {
-          "turno": "nocturna",
-          "hora": "21:00",
-          "cabeza": "710",
+          "turno": "vespertina",
+          "hora": "15:00",
+          "cabeza": "942",
           "validado": false
         }
       ]
@@ -156,9 +162,15 @@
           "hora": "12:00",
           "cabeza": "8031",
           "validado": false
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "0844",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-11-30T15:15:44-03:00"
+  "generado": "2026-11-30T15:30:36-03:00"
 }
