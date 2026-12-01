@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "ciudad",
+  "nombre": "Ciudad de Buenos Aires",
+  "digitos": 4,
+  "fecha": "2026-12-01",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "5114",
+        "3551",
+        "2005",
+        "3820",
+        "8103",
+        "4832",
+        "2508",
+        "2666",
+        "2895",
+        "6865",
+        "5093",
+        "1773",
+        "2500",
+        "1687",
+        "8884",
+        "5796",
+        "0309",
+        "8174",
+        "6732",
+        "1604"
+      ],
+      "letras": "EEMY",
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-01T10:30:30-03:00"
+}
