@@ -4,7 +4,7 @@
     {
       "sorteo": 9785,
       "fecha": "2026-11-30",
-      "validado": false
+      "validado": true
     },
     {
       "sorteo": 9784,
@@ -372,5 +372,5 @@
       "validado": false
     }
   ],
-  "generado": "2026-11-30T21:30:38-03:00"
+  "generado": "2026-11-30T21:45:37-03:00"
 }
