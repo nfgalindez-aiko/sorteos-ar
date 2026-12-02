@@ -93,7 +93,7 @@
           "turno": "vespertina",
           "hora": "18:00",
           "cabeza": "3354",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -125,7 +125,7 @@
           "turno": "vespertina",
           "hora": "18:00",
           "cabeza": "5479",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -166,6 +166,12 @@
           "hora": "15:00",
           "cabeza": "7207",
           "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "5907",
+          "validado": false
         }
       ]
     },
@@ -202,5 +208,5 @@
       ]
     }
   ],
-  "generado": "2026-12-02T18:15:41-03:00"
+  "generado": "2026-12-02T18:30:42-03:00"
 }
