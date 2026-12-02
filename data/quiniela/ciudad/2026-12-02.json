@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "ciudad",
+  "nombre": "Ciudad de Buenos Aires",
+  "digitos": 4,
+  "fecha": "2026-12-02",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "6702",
+        "3945",
+        "8101",
+        "6199",
+        "8506",
+        "7944",
+        "1571",
+        "1347",
+        "0941",
+        "0615",
+        "1639",
+        "8765",
+        "7343",
+        "9030",
+        "7638",
+        "9800",
+        "9071",
+        "6070",
+        "3900",
+        "5036"
+      ],
+      "letras": "BNSY",
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-02T10:45:38-03:00"
+}

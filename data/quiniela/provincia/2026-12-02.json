@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "provincia",
+  "nombre": "Provincia de Buenos Aires",
+  "digitos": 4,
+  "fecha": "2026-12-02",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "9279",
+        "0885",
+        "8666",
+        "0661",
+        "5926",
+        "0305",
+        "1000",
+        "7014",
+        "3646",
+        "2766",
+        "2687",
+        "5809",
+        "5255",
+        "2725",
+        "1939",
+        "3450",
+        "3577",
+        "4467",
+        "4153",
+        "9301"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-02T10:45:39-03:00"
+}
