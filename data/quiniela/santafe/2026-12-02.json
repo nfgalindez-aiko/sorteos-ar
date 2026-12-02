@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "santafe",
+  "nombre": "Santa Fe",
+  "digitos": 4,
+  "fecha": "2026-12-02",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "2577",
+        "9173",
+        "2137",
+        "6211",
+        "4870",
+        "4858",
+        "4550",
+        "9856",
+        "6133",
+        "6828",
+        "2204",
+        "8218",
+        "1366",
+        "3736",
+        "2469",
+        "1314",
+        "5418",
+        "6537",
+        "0617",
+        "6565"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-02T10:30:37-03:00"
+}
