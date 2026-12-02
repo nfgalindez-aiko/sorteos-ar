@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9786,
+  "fecha": "2026-12-01",
+  "numeros": [
+    "05",
+    "06",
+    "08",
+    "10",
+    "22",
+    "29",
+    "31",
+    "32",
+    "34",
+    "39",
+    "43",
+    "53",
+    "55",
+    "60",
+    "61",
+    "62",
+    "71",
+    "74",
+    "77",
+    "92"
+  ],
+  "letras": "CKQX",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 1012252533
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 2,
+      "premio": 1984014
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 28,
+      "premio": 82667
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 305,
+      "premio": 1700
+    }
+  ],
+  "proximo": {
+    "sorteo": 9787,
+    "fecha": "2026-12-02",
+    "pozo": 1188300000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-01T21:45:40-03:00"
+}
