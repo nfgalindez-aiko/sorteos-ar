@@ -20,13 +20,13 @@
         },
         {
           "aciertos": 5,
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 14,
+          "premio": 1194517
         },
         {
           "aciertos": 4,
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 677,
+          "premio": 4940
         }
       ]
     },
@@ -47,13 +47,13 @@
         },
         {
           "aciertos": 5,
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 4,
+          "premio": 4180809
         },
         {
           "aciertos": 4,
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 156,
+          "premio": 21440
         }
       ]
     },
@@ -97,11 +97,11 @@
   "proximo": {
     "sorteo": 3941,
     "fecha": "2026-12-05",
-    "pozo": 0
+    "pozo": 23752000000
   },
   "validado": false,
   "fuentes": [
     "A"
   ],
-  "generado": "2026-12-02T22:25:38-03:00"
+  "generado": "2026-12-02T22:30:34-03:00"
 }
