@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9786,
-  "fecha": "2026-12-01",
+  "sorteo": 9787,
+  "fecha": "2026-12-02",
   "numeros": [
+    "03",
+    "04",
     "05",
     "06",
-    "08",
-    "10",
-    "22",
-    "29",
-    "31",
-    "32",
-    "34",
-    "39",
-    "43",
-    "53",
-    "55",
-    "60",
+    "07",
+    "11",
+    "14",
+    "20",
+    "26",
+    "30",
+    "45",
     "61",
-    "62",
-    "71",
-    "74",
-    "77",
-    "92"
+    "65",
+    "66",
+    "67",
+    "70",
+    "73",
+    "76",
+    "81",
+    "83"
   ],
-  "letras": "CKQX",
+  "letras": "MNNZ",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 1012252533
+      "premio": 1031170839
     },
     {
       "aciertos": 7,
-      "ganadores": 2,
-      "premio": 1984014
+      "ganadores": 3,
+      "premio": 1393488
     },
     {
       "aciertos": 6,
-      "ganadores": 28,
-      "premio": 82667
+      "ganadores": 45,
+      "premio": 54191
     },
     {
       "aciertos": 5,
-      "ganadores": 305,
+      "ganadores": 393,
       "premio": 1700
     }
   ],
   "proximo": {
-    "sorteo": 9787,
-    "fecha": "2026-12-02",
-    "pozo": 1188300000
+    "sorteo": 9788,
+    "fecha": "2026-12-03",
+    "pozo": 1058600000
   },
-  "validado": true,
+  "validado": false,
   "fuentes": [
     "A",
-    "ciudad-nocturna(A+B)"
+    "ciudad-nocturna"
   ],
-  "generado": "2026-12-01T21:45:40-03:00"
+  "generado": "2026-12-02T21:35:37-03:00"
 }
