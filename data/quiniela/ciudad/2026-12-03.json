@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "ciudad",
+  "nombre": "Ciudad de Buenos Aires",
+  "digitos": 4,
+  "fecha": "2026-12-03",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "3584",
+        "5444",
+        "1797",
+        "0541",
+        "8889",
+        "1179",
+        "8458",
+        "2023",
+        "1889",
+        "9713",
+        "4674",
+        "9849",
+        "9295",
+        "2911",
+        "9167",
+        "6585",
+        "1161",
+        "0985",
+        "7422",
+        "9471"
+      ],
+      "letras": "IULT",
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-03T10:46:01-03:00"
+}
