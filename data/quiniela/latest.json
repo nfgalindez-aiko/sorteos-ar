@@ -30,6 +30,12 @@
           "hora": "18:00",
           "cabeza": "6071",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "8673",
+          "validado": false
         }
       ]
     },
@@ -62,6 +68,12 @@
           "hora": "18:00",
           "cabeza": "3183",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "8443",
+          "validado": false
         }
       ]
     },
@@ -232,5 +244,5 @@
       ]
     }
   ],
-  "generado": "2026-12-02T21:25:41-03:00"
+  "generado": "2026-12-02T21:30:37-03:00"
 }

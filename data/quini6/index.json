@@ -2,6 +2,11 @@
   "juego": "quini6",
   "sorteos": [
     {
+      "sorteo": 3431,
+      "fecha": "2026-12-02",
+      "validado": false
+    },
+    {
       "sorteo": 3430,
       "fecha": "2026-11-29",
       "validado": true
@@ -372,5 +377,5 @@
       "validado": false
     }
   ],
-  "generado": "2026-11-29T21:30:16-03:00"
+  "generado": "2026-12-02T21:30:34-03:00"
 }
