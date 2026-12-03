@@ -119,37 +119,13 @@
       "provincia": "cordoba",
       "nombre": "Córdoba",
       "digitos": 4,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-03",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "7304",
+          "cabeza": "7531",
           "validado": false
-        },
-        {
-          "turno": "primera",
-          "hora": "12:00",
-          "cabeza": "1112",
-          "validado": true
-        },
-        {
-          "turno": "matutina",
-          "hora": "15:00",
-          "cabeza": "1201",
-          "validado": true
-        },
-        {
-          "turno": "vespertina",
-          "hora": "18:00",
-          "cabeza": "5479",
-          "validado": true
-        },
-        {
-          "turno": "nocturna",
-          "hora": "21:00",
-          "cabeza": "3952",
-          "validado": true
         }
       ]
     },
@@ -177,36 +153,12 @@
       "provincia": "mendoza",
       "nombre": "Mendoza",
       "digitos": 4,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-03",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "9008",
-          "validado": false
-        },
-        {
-          "turno": "primera",
-          "hora": "12:00",
-          "cabeza": "2663",
-          "validado": false
-        },
-        {
-          "turno": "matutina",
-          "hora": "15:00",
-          "cabeza": "7207",
-          "validado": false
-        },
-        {
-          "turno": "vespertina",
-          "hora": "18:00",
-          "cabeza": "5907",
-          "validado": false
-        },
-        {
-          "turno": "nocturna",
-          "hora": "21:00",
-          "cabeza": "6554",
+          "cabeza": "9487",
           "validado": false
         }
       ]
@@ -250,5 +202,5 @@
       ]
     }
   ],
-  "generado": "2026-12-02T22:35:35-03:00"
+  "generado": "2026-12-03T10:31:04-03:00"
 }
