@@ -132,9 +132,15 @@
           "hora": "10:15",
           "cabeza": "1235",
           "validado": false
+        },
+        {
+          "turno": "primera",
+          "hora": "12:00",
+          "cabeza": "9650",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-04T12:16:10-03:00"
+  "generado": "2026-12-04T12:31:12-03:00"
 }
