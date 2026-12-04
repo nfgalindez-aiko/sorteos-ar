@@ -62,15 +62,17 @@
         "7432"
       ],
       "letras": null,
-      "validado": false,
+      "validado": true,
       "fuentes": [
-        "A"
+        "A",
+        "B"
       ]
     }
   ],
   "validado": false,
   "fuentes": [
-    "A"
+    "A",
+    "B"
   ],
-  "generado": "2026-12-04T12:16:07-03:00"
+  "generado": "2026-12-04T12:46:05-03:00"
 }
