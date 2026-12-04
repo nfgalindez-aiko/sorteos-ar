@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "entrerios",
+  "nombre": "Entre Ríos",
+  "digitos": 4,
+  "fecha": "2026-12-04",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "1235",
+        "2047",
+        "4088",
+        "2396",
+        "4946",
+        "5634",
+        "4301",
+        "9447",
+        "4311",
+        "0407",
+        "7981",
+        "2062",
+        "1202",
+        "2228",
+        "2805",
+        "4895",
+        "7799",
+        "8986",
+        "6935",
+        "4845"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-04T10:31:02-03:00"
+}

@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "ciudad",
+  "nombre": "Ciudad de Buenos Aires",
+  "digitos": 4,
+  "fecha": "2026-12-04",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "9596",
+        "6076",
+        "5574",
+        "5462",
+        "6511",
+        "0454",
+        "6192",
+        "7960",
+        "7417",
+        "9350",
+        "3338",
+        "6026",
+        "3420",
+        "1152",
+        "8153",
+        "7369",
+        "1463",
+        "3721",
+        "2072",
+        "4568"
+      ],
+      "letras": "ICPQ",
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-04T10:31:00-03:00"
+}

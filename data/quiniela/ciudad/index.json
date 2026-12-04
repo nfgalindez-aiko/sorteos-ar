@@ -3,6 +3,11 @@
   "provincia": "ciudad",
   "fechas": [
     {
+      "fecha": "2026-12-04",
+      "turnos": 1,
+      "validado": false
+    },
+    {
       "fecha": "2026-12-03",
       "turnos": 5,
       "validado": false
@@ -296,12 +301,7 @@
       "fecha": "2026-09-26",
       "turnos": 5,
       "validado": false
-    },
-    {
-      "fecha": "2026-09-25",
-      "turnos": 5,
-      "validado": false
     }
   ],
-  "generado": "2026-12-03T21:16:03-03:00"
+  "generado": "2026-12-04T10:31:00-03:00"
 }

@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "mendoza",
+  "nombre": "Mendoza",
+  "digitos": 4,
+  "fecha": "2026-12-04",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "6138",
+        "5804",
+        "4362",
+        "6140",
+        "2014",
+        "1543",
+        "7318",
+        "9287",
+        "2853",
+        "9164",
+        "9872",
+        "5671",
+        "5274",
+        "7256",
+        "4298",
+        "5923",
+        "8414",
+        "9980",
+        "1476",
+        "0784"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-04T10:31:01-03:00"
+}
