@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "uruguay",
+  "nombre": "Montevideo (Uruguay)",
+  "digitos": 3,
+  "fecha": "2026-12-04",
+  "turnos": [
+    {
+      "turno": "vespertina",
+      "hora": "15:00",
+      "numeros": [
+        "618",
+        "001",
+        "593",
+        "437",
+        "467",
+        "475",
+        "497",
+        "553",
+        "109",
+        "526",
+        "290",
+        "651",
+        "173",
+        "163",
+        "058",
+        "603",
+        "208",
+        "461",
+        "307",
+        "012"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-04T15:31:11-03:00"
+}
