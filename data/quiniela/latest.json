@@ -23,7 +23,7 @@
           "turno": "matutina",
           "hora": "15:00",
           "cabeza": "0142",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -49,7 +49,7 @@
           "turno": "matutina",
           "hora": "15:00",
           "cabeza": "9485",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -75,7 +75,7 @@
           "turno": "matutina",
           "hora": "15:00",
           "cabeza": "3017",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -101,7 +101,7 @@
           "turno": "matutina",
           "hora": "15:00",
           "cabeza": "2566",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -168,9 +168,15 @@
           "hora": "12:00",
           "cabeza": "3121",
           "validado": false
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "1794",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-05T15:15:35-03:00"
+  "generado": "2026-12-05T15:30:37-03:00"
 }
