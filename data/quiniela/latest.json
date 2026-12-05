@@ -19,37 +19,13 @@
       "provincia": "provincia",
       "nombre": "Provincia de Buenos Aires",
       "digitos": 4,
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-05",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "4034",
+          "cabeza": "1089",
           "validado": false
-        },
-        {
-          "turno": "primera",
-          "hora": "12:00",
-          "cabeza": "8418",
-          "validado": true
-        },
-        {
-          "turno": "matutina",
-          "hora": "15:00",
-          "cabeza": "2941",
-          "validado": true
-        },
-        {
-          "turno": "vespertina",
-          "hora": "18:00",
-          "cabeza": "4814",
-          "validado": true
-        },
-        {
-          "turno": "nocturna",
-          "hora": "21:00",
-          "cabeza": "3414",
-          "validado": true
         }
       ]
     },
@@ -119,40 +95,16 @@
       "provincia": "entrerios",
       "nombre": "Entre Ríos",
       "digitos": 4,
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-05",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "1235",
-          "validado": false
-        },
-        {
-          "turno": "primera",
-          "hora": "12:00",
-          "cabeza": "9650",
-          "validado": false
-        },
-        {
-          "turno": "matutina",
-          "hora": "15:00",
-          "cabeza": "2439",
-          "validado": false
-        },
-        {
-          "turno": "vespertina",
-          "hora": "18:00",
-          "cabeza": "2244",
-          "validado": false
-        },
-        {
-          "turno": "nocturna",
-          "hora": "21:00",
-          "cabeza": "6601",
+          "cabeza": "5341",
           "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-05T10:30:35-03:00"
+  "generado": "2026-12-05T10:45:34-03:00"
 }
