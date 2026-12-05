@@ -62,15 +62,17 @@
         "0348"
       ],
       "letras": null,
-      "validado": false,
+      "validado": true,
       "fuentes": [
-        "A"
+        "A",
+        "B"
       ]
     }
   ],
   "validado": false,
   "fuentes": [
-    "A"
+    "A",
+    "B"
   ],
-  "generado": "2026-12-05T12:15:36-03:00"
+  "generado": "2026-12-05T12:45:38-03:00"
 }
