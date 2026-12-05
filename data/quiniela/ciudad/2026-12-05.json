@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "ciudad",
+  "nombre": "Ciudad de Buenos Aires",
+  "digitos": 4,
+  "fecha": "2026-12-05",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "5352",
+        "1003",
+        "7723",
+        "0978",
+        "7556",
+        "2545",
+        "9186",
+        "1314",
+        "3439",
+        "4104",
+        "1637",
+        "5566",
+        "9835",
+        "5289",
+        "7313",
+        "8825",
+        "8639",
+        "3682",
+        "7941",
+        "9311"
+      ],
+      "letras": "BFSZ",
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-05T10:30:33-03:00"
+}

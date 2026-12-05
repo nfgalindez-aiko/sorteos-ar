@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "cordoba",
+  "nombre": "Córdoba",
+  "digitos": 4,
+  "fecha": "2026-12-05",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "2606",
+        "9449",
+        "8441",
+        "2955",
+        "9348",
+        "0841",
+        "1070",
+        "8032",
+        "0149",
+        "3242",
+        "6968",
+        "8152",
+        "9784",
+        "2146",
+        "3134",
+        "5945",
+        "2309",
+        "7995",
+        "2407",
+        "5204"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-05T10:30:34-03:00"
+}
