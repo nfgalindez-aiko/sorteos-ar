@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9789,
-  "fecha": "2026-12-04",
+  "sorteo": 9790,
+  "fecha": "2026-12-05",
   "numeros": [
-    "02",
-    "03",
-    "06",
+    "04",
     "11",
-    "19",
-    "20",
-    "21",
     "28",
-    "54",
-    "59",
+    "29",
+    "34",
+    "35",
+    "39",
+    "48",
     "63",
-    "69",
-    "71",
-    "74",
+    "65",
+    "68",
+    "70",
+    "72",
     "79",
-    "80",
     "84",
-    "91",
+    "86",
+    "87",
     "94",
+    "97",
     "99"
   ],
-  "letras": "EKNX",
+  "letras": "IURR",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 1068189621
+      "premio": 1090032675
     },
     {
       "aciertos": 7,
       "ganadores": 1,
-      "premio": 8218584
+      "premio": 4793688
     },
     {
       "aciertos": 6,
-      "ganadores": 27,
-      "premio": 91838
+      "ganadores": 14,
+      "premio": 199737
     },
     {
       "aciertos": 5,
-      "ganadores": 306,
+      "ganadores": 196,
       "premio": 1700
     }
   ],
   "proximo": {
-    "sorteo": 9790,
-    "fecha": "2026-12-05",
-    "pozo": 1096100000
+    "sorteo": 9791,
+    "fecha": "2026-12-07",
+    "pozo": 1121500000
   },
-  "validado": true,
+  "validado": false,
   "fuentes": [
     "A",
-    "ciudad-nocturna(A+B)"
+    "ciudad-nocturna"
   ],
-  "generado": "2026-12-04T21:31:06-03:00"
+  "generado": "2026-12-05T21:30:34-03:00"
 }

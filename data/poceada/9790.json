@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9790,
+  "fecha": "2026-12-05",
+  "numeros": [
+    "04",
+    "11",
+    "28",
+    "29",
+    "34",
+    "35",
+    "39",
+    "48",
+    "63",
+    "65",
+    "68",
+    "70",
+    "72",
+    "79",
+    "84",
+    "86",
+    "87",
+    "94",
+    "97",
+    "99"
+  ],
+  "letras": "IURR",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 1090032675
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 1,
+      "premio": 4793688
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 14,
+      "premio": 199737
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 196,
+      "premio": 1700
+    }
+  ],
+  "proximo": {
+    "sorteo": 9791,
+    "fecha": "2026-12-07",
+    "pozo": 1121500000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-12-05T21:30:34-03:00"
+}
