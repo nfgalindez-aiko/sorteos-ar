@@ -3,6 +3,11 @@
   "provincia": "entrerios",
   "fechas": [
     {
+      "fecha": "2026-12-06",
+      "turnos": 2,
+      "validado": false
+    },
+    {
       "fecha": "2026-12-05",
       "turnos": 5,
       "validado": false
@@ -296,12 +301,7 @@
       "fecha": "2026-10-08",
       "turnos": 5,
       "validado": false
-    },
-    {
-      "fecha": "2026-10-07",
-      "turnos": 5,
-      "validado": false
     }
   ],
-  "generado": "2026-12-05T21:20:45-03:00"
+  "generado": "2026-12-06T19:18:11-03:00"
 }
