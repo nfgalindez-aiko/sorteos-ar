@@ -1,6 +1,12 @@
 {
   "novedades": [
     {
+      "juego": "lotoplus",
+      "sorteo": 3941,
+      "fecha": "2026-12-05",
+      "validado_en": "2026-12-05T22:40:37-03:00"
+    },
+    {
       "juego": "poceada",
       "sorteo": 9790,
       "fecha": "2026-12-05",
@@ -293,13 +299,7 @@
       "sorteo": 9762,
       "fecha": "2026-11-03",
       "validado_en": "2026-11-03T21:31:00-03:00"
-    },
-    {
-      "juego": "poceada",
-      "sorteo": 9761,
-      "fecha": "2026-11-02",
-      "validado_en": "2026-11-02T21:46:01-03:00"
     }
   ],
-  "generado": "2026-12-05T21:35:44-03:00"
+  "generado": "2026-12-05T22:40:37-03:00"
 }
