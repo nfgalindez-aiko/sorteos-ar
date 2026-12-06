@@ -30,6 +30,12 @@
           "hora": "18:00",
           "cabeza": "3476",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "3672",
+          "validado": false
         }
       ]
     },
@@ -62,6 +68,12 @@
           "hora": "18:00",
           "cabeza": "8164",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "3747",
+          "validado": false
         }
       ]
     },
@@ -145,18 +157,12 @@
       "provincia": "uruguay",
       "nombre": "Montevideo (Uruguay)",
       "digitos": 3,
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-05",
       "turnos": [
-        {
-          "turno": "vespertina",
-          "hora": "15:00",
-          "cabeza": "618",
-          "validado": false
-        },
         {
           "turno": "nocturna",
           "hora": "21:00",
-          "cabeza": "427",
+          "cabeza": "007",
           "validado": false
         }
       ]
@@ -228,9 +234,15 @@
           "hora": "18:00",
           "cabeza": "8478",
           "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "5022",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-05T21:15:38-03:00"
+  "generado": "2026-12-05T21:20:45-03:00"
 }

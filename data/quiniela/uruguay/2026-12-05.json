@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "uruguay",
+  "nombre": "Montevideo (Uruguay)",
+  "digitos": 3,
+  "fecha": "2026-12-05",
+  "turnos": [
+    {
+      "turno": "nocturna",
+      "hora": "21:00",
+      "numeros": [
+        "007",
+        "840",
+        "102",
+        "041",
+        "699",
+        "165",
+        "808",
+        "310",
+        "900",
+        "235",
+        "753",
+        "502",
+        "873",
+        "210",
+        "154",
+        "613",
+        "222",
+        "008",
+        "523",
+        "069"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-05T21:20:44-03:00"
+}
