@@ -52,10 +52,10 @@
     "fecha": "2026-12-07",
     "pozo": 1121500000
   },
-  "validado": false,
+  "validado": true,
   "fuentes": [
     "A",
-    "ciudad-nocturna"
+    "ciudad-nocturna(A+B)"
   ],
-  "generado": "2026-12-05T21:30:34-03:00"
+  "generado": "2026-12-05T21:35:44-03:00"
 }
