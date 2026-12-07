@@ -17,7 +17,7 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "3176",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -37,7 +37,7 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "8985",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -57,7 +57,7 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "0221",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -77,7 +77,7 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "4012",
-          "validado": false
+          "validado": true
         }
       ]
     },
@@ -136,5 +136,5 @@
       ]
     }
   ],
-  "generado": "2026-12-07T12:15:55-03:00"
+  "generado": "2026-12-07T12:30:51-03:00"
 }
