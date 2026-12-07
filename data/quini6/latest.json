@@ -83,13 +83,7 @@
         28,
         34
       ],
-      "premios": [
-        {
-          "aciertos": 6,
-          "ganadores": 1,
-          "premio": 511603552
-        }
-      ]
+      "premios": []
     }
   },
   "pozo_extra": {
@@ -99,11 +93,15 @@
   "proximo": {
     "sorteo": 3433,
     "fecha": "2026-12-09",
-    "pozo": null
+    "pozo": 5500000000
   },
-  "validado": false,
+  "validado": true,
   "fuentes": [
+    "A",
     "B"
   ],
-  "generado": "2026-12-06T21:30:46-03:00"
+  "premios_en_disputa": [
+    "modalidades.siempre_sale.premios.6"
+  ],
+  "generado": "2026-12-06T21:35:46-03:00"
 }
