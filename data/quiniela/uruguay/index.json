@@ -3,6 +3,11 @@
   "provincia": "uruguay",
   "fechas": [
     {
+      "fecha": "2026-12-07",
+      "turnos": 1,
+      "validado": false
+    },
+    {
       "fecha": "2026-12-05",
       "turnos": 1,
       "validado": false
@@ -296,12 +301,7 @@
       "fecha": "2026-09-26",
       "turnos": 1,
       "validado": false
-    },
-    {
-      "fecha": "2026-09-25",
-      "turnos": 2,
-      "validado": false
     }
   ],
-  "generado": "2026-12-05T21:20:44-03:00"
+  "generado": "2026-12-07T15:30:56-03:00"
 }
