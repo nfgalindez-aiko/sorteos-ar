@@ -2,6 +2,11 @@
   "juego": "brinco",
   "sorteos": [
     {
+      "sorteo": 1383,
+      "fecha": "2026-12-06",
+      "validado": false
+    },
+    {
       "sorteo": 1382,
       "fecha": "2026-11-29",
       "validado": true
@@ -67,5 +72,5 @@
       "validado": true
     }
   ],
-  "generado": "2026-11-29T21:10:18-03:00"
+  "generado": "2026-12-06T21:10:48-03:00"
 }
