@@ -3,6 +3,11 @@
   "provincia": "santafe",
   "fechas": [
     {
+      "fecha": "2026-12-07",
+      "turnos": 1,
+      "validado": false
+    },
+    {
       "fecha": "2026-12-05",
       "turnos": 5,
       "validado": false
@@ -296,12 +301,7 @@
       "fecha": "2026-09-29",
       "turnos": 5,
       "validado": false
-    },
-    {
-      "fecha": "2026-09-28",
-      "turnos": 5,
-      "validado": false
     }
   ],
-  "generado": "2026-12-05T21:15:35-03:00"
+  "generado": "2026-12-07T10:30:57-03:00"
 }
