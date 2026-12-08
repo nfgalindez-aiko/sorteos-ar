@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9791,
+  "fecha": "2026-12-07",
+  "numeros": [
+    "00",
+    "03",
+    "04",
+    "15",
+    "23",
+    "25",
+    "26",
+    "28",
+    "38",
+    "44",
+    "45",
+    "49",
+    "50",
+    "56",
+    "63",
+    "65",
+    "67",
+    "72",
+    "76",
+    "85"
+  ],
+  "letras": "EOBV",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 1104765171
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 2,
+      "premio": 1712934
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 13,
+      "premio": 153725
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 180,
+      "premio": 1700
+    }
+  ],
+  "proximo": {
+    "sorteo": 9792,
+    "fecha": "2026-12-08",
+    "pozo": 1127300000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-07T23:44:36-03:00"
+}
