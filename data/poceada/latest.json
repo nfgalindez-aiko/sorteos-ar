@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9791,
-  "fecha": "2026-12-07",
+  "sorteo": 9792,
+  "fecha": "2026-12-09",
   "numeros": [
-    "00",
-    "03",
-    "04",
     "15",
+    "21",
+    "22",
     "23",
-    "25",
-    "26",
-    "28",
+    "37",
     "38",
-    "44",
-    "45",
-    "49",
-    "50",
-    "56",
-    "63",
+    "46",
+    "47",
+    "51",
+    "52",
+    "55",
+    "57",
+    "60",
+    "62",
     "65",
-    "67",
-    "72",
-    "76",
-    "85"
+    "81",
+    "86",
+    "90",
+    "95",
+    "97"
   ],
-  "letras": "EOBV",
+  "letras": "EFRX",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 1104765171
+      "premio": 1123806057
     },
     {
       "aciertos": 7,
       "ganadores": 2,
-      "premio": 1712934
+      "premio": 2075382
     },
     {
       "aciertos": 6,
-      "ganadores": 13,
-      "premio": 153725
+      "ganadores": 14,
+      "premio": 172948
     },
     {
       "aciertos": 5,
-      "ganadores": 180,
+      "ganadores": 164,
       "premio": 1700
     }
   ],
   "proximo": {
-    "sorteo": 9792,
-    "fecha": "2026-12-08",
-    "pozo": 1127300000
+    "sorteo": 9793,
+    "fecha": "2026-12-10",
+    "pozo": 1172000000
   },
-  "validado": true,
+  "validado": false,
   "fuentes": [
     "A",
-    "ciudad-nocturna(A+B)"
+    "ciudad-nocturna"
   ],
-  "generado": "2026-12-07T23:44:36-03:00"
+  "generado": "2026-12-10T00:52:48-03:00"
 }

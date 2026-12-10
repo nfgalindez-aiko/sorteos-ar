@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9792,
+  "fecha": "2026-12-09",
+  "numeros": [
+    "15",
+    "21",
+    "22",
+    "23",
+    "37",
+    "38",
+    "46",
+    "47",
+    "51",
+    "52",
+    "55",
+    "57",
+    "60",
+    "62",
+    "65",
+    "81",
+    "86",
+    "90",
+    "95",
+    "97"
+  ],
+  "letras": "EFRX",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 1123806057
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 2,
+      "premio": 2075382
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 14,
+      "premio": 172948
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 164,
+      "premio": 1700
+    }
+  ],
+  "proximo": {
+    "sorteo": 9793,
+    "fecha": "2026-12-10",
+    "pozo": 1172000000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-12-10T00:52:48-03:00"
+}

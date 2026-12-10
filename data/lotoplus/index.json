@@ -2,6 +2,11 @@
   "juego": "lotoplus",
   "sorteos": [
     {
+      "sorteo": 3942,
+      "fecha": "2026-12-09",
+      "validado": true
+    },
+    {
       "sorteo": 3941,
       "fecha": "2026-12-05",
       "validado": true
@@ -137,5 +142,5 @@
       "validado": true
     }
   ],
-  "generado": "2026-12-05T22:40:37-03:00"
+  "generado": "2026-12-10T00:52:46-03:00"
 }
