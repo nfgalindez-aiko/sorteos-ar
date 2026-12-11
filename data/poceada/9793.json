@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9793,
+  "fecha": "2026-12-10",
+  "numeros": [
+    "01",
+    "05",
+    "21",
+    "24",
+    "26",
+    "33",
+    "43",
+    "44",
+    "45",
+    "46",
+    "50",
+    "57",
+    "58",
+    "72",
+    "73",
+    "80",
+    "91",
+    "92",
+    "95",
+    "97"
+  ],
+  "letras": "BFLS",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 1141827315
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 4019328
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 13,
+      "premio": 180354
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 190,
+      "premio": 1700
+    }
+  ],
+  "proximo": {
+    "sorteo": 9794,
+    "fecha": "2026-12-11",
+    "pozo": 1172300000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-12-11T03:20:33-03:00"
+}
