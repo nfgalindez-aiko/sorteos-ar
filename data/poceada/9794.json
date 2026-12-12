@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9794,
+  "fecha": "2026-12-11",
+  "numeros": [
+    "00",
+    "01",
+    "05",
+    "14",
+    "18",
+    "26",
+    "37",
+    "46",
+    "47",
+    "49",
+    "52",
+    "53",
+    "59",
+    "69",
+    "73",
+    "78",
+    "83",
+    "85",
+    "91",
+    "92"
+  ],
+  "letras": "UBQY",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 1161619071
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 8379612
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 20,
+      "premio": 122175
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 182,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9795,
+    "fecha": "2026-12-12",
+    "pozo": 1198700000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-12-12T03:18:50-03:00"
+}
