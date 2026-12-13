@@ -1,32 +1,32 @@
 {
   "juego": "lotoplus",
-  "sorteo": 3942,
-  "fecha": "2026-12-09",
+  "sorteo": 3943,
+  "fecha": "2026-12-12",
   "modalidades": {
     "tradicional": {
       "numeros": [
-        2,
-        5,
-        6,
         14,
-        26,
-        39
+        18,
+        22,
+        31,
+        35,
+        36
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 4996960115
+          "premio": 5048816488
         },
         {
           "aciertos": 5,
-          "ganadores": 3,
-          "premio": 5052544
+          "ganadores": 8,
+          "premio": 2817327
         },
         {
           "aciertos": 4,
-          "ganadores": 363,
-          "premio": 8351
+          "ganadores": 567,
+          "premio": 7950
         }
       ]
     },
@@ -34,75 +34,75 @@
       "numeros": [
         8,
         9,
-        14,
-        22,
-        30,
-        31
+        10,
+        12,
+        18,
+        42
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 2864860741
+          "premio": 2916717114
         },
         {
           "aciertos": 5,
-          "ganadores": 14,
-          "premio": 1082688
+          "ganadores": 32,
+          "premio": 704331
         },
         {
           "aciertos": 4,
-          "ganadores": 592,
-          "premio": 5120
+          "ganadores": 638,
+          "premio": 7065
         }
       ]
     },
     "desquite": {
       "numeros": [
-        0,
-        4,
-        25,
-        33,
-        36,
-        40
+        2,
+        9,
+        18,
+        19,
+        24,
+        36
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 204285657
+          "premio": 255250152
         }
       ]
     },
     "sale_o_sale": {
       "numeros": [
-        5,
+        0,
         7,
-        16,
-        19,
-        40,
-        44
+        36,
+        37,
+        41,
+        45
       ],
       "premios": [
         {
           "aciertos": 5,
-          "ganadores": 5,
-          "premio": 7808477
+          "ganadores": 7,
+          "premio": 8293430
         }
       ]
     }
   },
-  "numero_plus": 0,
+  "numero_plus": 7,
   "pozo_extra": null,
   "proximo": {
-    "sorteo": 3943,
-    "fecha": "2026-12-12",
-    "pozo": 24510000000
+    "sorteo": 3944,
+    "fecha": "2026-12-16",
+    "pozo": 24965000000
   },
   "validado": true,
   "fuentes": [
     "A",
     "B"
   ],
-  "generado": "2026-12-10T00:52:45-03:00"
+  "generado": "2026-12-13T01:59:38-03:00"
 }

@@ -1,0 +1,45 @@
+{
+  "juego": "quiniela",
+  "provincia": "uruguay",
+  "nombre": "Montevideo (Uruguay)",
+  "digitos": 3,
+  "fecha": "2026-12-12",
+  "turnos": [
+    {
+      "turno": "nocturna",
+      "hora": "21:00",
+      "numeros": [
+        "532",
+        "546",
+        "930",
+        "669",
+        "623",
+        "370",
+        "120",
+        "268",
+        "161",
+        "394",
+        "184",
+        "732",
+        "748",
+        "997",
+        "105",
+        "194",
+        "659",
+        "934",
+        "655",
+        "562"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A"
+  ],
+  "generado": "2026-12-13T01:59:41-03:00"
+}

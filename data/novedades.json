@@ -1,6 +1,18 @@
 {
   "novedades": [
     {
+      "juego": "poceada",
+      "sorteo": 9795,
+      "fecha": "2026-12-12",
+      "validado_en": "2026-12-13T01:59:42-03:00"
+    },
+    {
+      "juego": "lotoplus",
+      "sorteo": 3943,
+      "fecha": "2026-12-12",
+      "validado_en": "2026-12-13T01:59:38-03:00"
+    },
+    {
       "juego": "lotoplus",
       "sorteo": 3942,
       "fecha": "2026-12-09",
@@ -287,19 +299,7 @@
       "sorteo": 9766,
       "fecha": "2026-11-07",
       "validado_en": "2026-11-07T21:30:51-03:00"
-    },
-    {
-      "juego": "poceada",
-      "sorteo": 9765,
-      "fecha": "2026-11-06",
-      "validado_en": "2026-11-06T21:45:53-03:00"
-    },
-    {
-      "juego": "poceada",
-      "sorteo": 9764,
-      "fecha": "2026-11-05",
-      "validado_en": "2026-11-05T22:02:09-03:00"
     }
   ],
-  "generado": "2026-12-10T00:52:45-03:00"
+  "generado": "2026-12-13T01:59:42-03:00"
 }

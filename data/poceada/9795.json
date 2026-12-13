@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9795,
+  "fecha": "2026-12-12",
+  "numeros": [
+    "00",
+    "13",
+    "14",
+    "16",
+    "17",
+    "22",
+    "23",
+    "26",
+    "32",
+    "36",
+    "40",
+    "42",
+    "49",
+    "57",
+    "59",
+    "64",
+    "66",
+    "73",
+    "90",
+    "93"
+  ],
+  "letras": "ANRV",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 1,
+      "premio": 1183869069
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 3,
+      "premio": 4421880
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 40,
+      "premio": 71255
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 468,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9796,
+    "fecha": "2026-12-14",
+    "pozo": 150000000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-13T01:59:42-03:00"
+}
