@@ -1,6 +1,18 @@
 {
   "novedades": [
     {
+      "juego": "brinco",
+      "sorteo": 1384,
+      "fecha": "2026-12-13",
+      "validado_en": "2026-12-14T02:30:48-03:00"
+    },
+    {
+      "juego": "quini6",
+      "sorteo": 3434,
+      "fecha": "2026-12-13",
+      "validado_en": "2026-12-14T02:30:47-03:00"
+    },
+    {
       "juego": "poceada",
       "sorteo": 9795,
       "fecha": "2026-12-12",
@@ -287,19 +299,7 @@
       "sorteo": 3424,
       "fecha": "2026-11-08",
       "validado_en": "2026-11-08T21:35:49-03:00"
-    },
-    {
-      "juego": "lotoplus",
-      "sorteo": 3933,
-      "fecha": "2026-11-07",
-      "validado_en": "2026-11-08T00:32:44-03:00"
-    },
-    {
-      "juego": "poceada",
-      "sorteo": 9766,
-      "fecha": "2026-11-07",
-      "validado_en": "2026-11-07T21:30:51-03:00"
     }
   ],
-  "generado": "2026-12-13T01:59:42-03:00"
+  "generado": "2026-12-14T02:30:48-03:00"
 }
