@@ -5,37 +5,37 @@
       "provincia": "ciudad",
       "nombre": "Ciudad de Buenos Aires",
       "digitos": 4,
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-14",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "6731",
+          "cabeza": "3533",
           "validado": false
         },
         {
           "turno": "primera",
           "hora": "12:00",
-          "cabeza": "5729",
-          "validado": true
+          "cabeza": "7365",
+          "validado": false
         },
         {
           "turno": "matutina",
           "hora": "15:00",
-          "cabeza": "4809",
-          "validado": true
+          "cabeza": "3089",
+          "validado": false
         },
         {
           "turno": "vespertina",
           "hora": "18:00",
-          "cabeza": "3612",
-          "validado": true
+          "cabeza": "8651",
+          "validado": false
         },
         {
           "turno": "nocturna",
           "hora": "21:00",
-          "cabeza": "6513",
-          "validado": true
+          "cabeza": "2010",
+          "validado": false
         }
       ]
     },
@@ -43,37 +43,37 @@
       "provincia": "provincia",
       "nombre": "Provincia de Buenos Aires",
       "digitos": 4,
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-14",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "7961",
+          "cabeza": "2480",
           "validado": false
         },
         {
           "turno": "primera",
           "hora": "12:00",
-          "cabeza": "1677",
-          "validado": true
+          "cabeza": "6625",
+          "validado": false
         },
         {
           "turno": "matutina",
           "hora": "15:00",
-          "cabeza": "0137",
-          "validado": true
+          "cabeza": "1089",
+          "validado": false
         },
         {
           "turno": "vespertina",
           "hora": "18:00",
-          "cabeza": "1643",
-          "validado": true
+          "cabeza": "0320",
+          "validado": false
         },
         {
           "turno": "nocturna",
           "hora": "21:00",
-          "cabeza": "8519",
-          "validado": true
+          "cabeza": "8802",
+          "validado": false
         }
       ]
     },
@@ -81,37 +81,37 @@
       "provincia": "santafe",
       "nombre": "Santa Fe",
       "digitos": 4,
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-14",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "0831",
+          "cabeza": "3800",
           "validado": false
         },
         {
           "turno": "primera",
           "hora": "12:00",
-          "cabeza": "0497",
-          "validado": true
+          "cabeza": "4715",
+          "validado": false
         },
         {
           "turno": "matutina",
           "hora": "15:00",
-          "cabeza": "5902",
-          "validado": true
+          "cabeza": "4353",
+          "validado": false
         },
         {
           "turno": "vespertina",
           "hora": "18:00",
-          "cabeza": "6788",
-          "validado": true
+          "cabeza": "4172",
+          "validado": false
         },
         {
           "turno": "nocturna",
           "hora": "21:00",
-          "cabeza": "1267",
-          "validado": true
+          "cabeza": "0682",
+          "validado": false
         }
       ]
     },
@@ -119,37 +119,37 @@
       "provincia": "cordoba",
       "nombre": "Córdoba",
       "digitos": 4,
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-14",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "2620",
+          "cabeza": "3136",
           "validado": false
         },
         {
           "turno": "primera",
           "hora": "12:00",
-          "cabeza": "9291",
-          "validado": true
+          "cabeza": "1624",
+          "validado": false
         },
         {
           "turno": "matutina",
           "hora": "15:00",
-          "cabeza": "6374",
-          "validado": true
+          "cabeza": "0706",
+          "validado": false
         },
         {
           "turno": "vespertina",
           "hora": "18:00",
-          "cabeza": "1811",
-          "validado": true
+          "cabeza": "3578",
+          "validado": false
         },
         {
           "turno": "nocturna",
           "hora": "21:00",
-          "cabeza": "7509",
-          "validado": true
+          "cabeza": "6624",
+          "validado": false
         }
       ]
     },
@@ -157,12 +157,18 @@
       "provincia": "uruguay",
       "nombre": "Montevideo (Uruguay)",
       "digitos": 3,
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-14",
       "turnos": [
+        {
+          "turno": "vespertina",
+          "hora": "15:00",
+          "cabeza": "499",
+          "validado": false
+        },
         {
           "turno": "nocturna",
           "hora": "21:00",
-          "cabeza": "532",
+          "cabeza": "402",
           "validado": false
         }
       ]
@@ -171,36 +177,36 @@
       "provincia": "mendoza",
       "nombre": "Mendoza",
       "digitos": 4,
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-14",
       "turnos": [
         {
           "turno": "previa",
           "hora": "10:15",
-          "cabeza": "6491",
+          "cabeza": "4443",
           "validado": false
         },
         {
           "turno": "primera",
           "hora": "12:00",
-          "cabeza": "8868",
+          "cabeza": "8893",
           "validado": false
         },
         {
           "turno": "matutina",
           "hora": "15:00",
-          "cabeza": "8583",
+          "cabeza": "2510",
           "validado": false
         },
         {
           "turno": "vespertina",
           "hora": "18:00",
-          "cabeza": "9053",
+          "cabeza": "7490",
           "validado": false
         },
         {
           "turno": "nocturna",
           "hora": "21:00",
-          "cabeza": "5056",
+          "cabeza": "9753",
           "validado": false
         }
       ]
@@ -209,22 +215,40 @@
       "provincia": "entrerios",
       "nombre": "Entre Ríos",
       "digitos": 4,
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-14",
       "turnos": [
+        {
+          "turno": "previa",
+          "hora": "10:15",
+          "cabeza": "3654",
+          "validado": false
+        },
         {
           "turno": "primera",
           "hora": "12:00",
-          "cabeza": "1805",
+          "cabeza": "6240",
           "validado": false
         },
         {
           "turno": "matutina",
           "hora": "15:00",
-          "cabeza": "8791",
+          "cabeza": "7500",
+          "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "3827",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "8207",
           "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-14T02:30:52-03:00"
+  "generado": "2026-12-15T07:30:15-03:00"
 }

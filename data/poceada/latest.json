@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9795,
-  "fecha": "2026-12-12",
+  "sorteo": 9796,
+  "fecha": "2026-12-14",
   "numeros": [
-    "00",
-    "13",
+    "06",
+    "10",
+    "11",
     "14",
-    "16",
-    "17",
-    "22",
+    "21",
     "23",
-    "26",
-    "32",
-    "36",
-    "40",
-    "42",
-    "49",
-    "57",
+    "29",
+    "30",
+    "50",
+    "53",
+    "56",
     "59",
-    "64",
-    "66",
+    "68",
+    "71",
     "73",
-    "90",
-    "93"
+    "76",
+    "81",
+    "93",
+    "97",
+    "98"
   ],
-  "letras": "ANRV",
+  "letras": "ECPP",
   "premios": [
     {
       "aciertos": 8,
-      "ganadores": 1,
-      "premio": 1183869069
+      "ganadores": 0,
+      "premio": 160168200
     },
     {
       "aciertos": 7,
-      "ganadores": 3,
-      "premio": 4421880
+      "ganadores": 0,
+      "premio": 2033640
     },
     {
       "aciertos": 6,
-      "ganadores": 40,
-      "premio": 71255
+      "ganadores": 14,
+      "premio": 84735
     },
     {
       "aciertos": 5,
-      "ganadores": 468,
+      "ganadores": 122,
       "premio": 2000
     }
   ],
   "proximo": {
-    "sorteo": 9796,
-    "fecha": "2026-12-14",
-    "pozo": 150000000
+    "sorteo": 9797,
+    "fecha": "2026-12-15",
+    "pozo": 175500000
   },
-  "validado": true,
+  "validado": false,
   "fuentes": [
     "A",
-    "ciudad-nocturna(A+B)"
+    "ciudad-nocturna"
   ],
-  "generado": "2026-12-13T01:59:42-03:00"
+  "generado": "2026-12-15T07:30:16-03:00"
 }
