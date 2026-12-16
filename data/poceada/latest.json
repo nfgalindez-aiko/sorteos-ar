@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9796,
-  "fecha": "2026-12-14",
+  "sorteo": 9797,
+  "fecha": "2026-12-15",
   "numeros": [
+    "03",
     "06",
     "10",
-    "11",
-    "14",
-    "21",
-    "23",
-    "29",
-    "30",
-    "50",
-    "53",
-    "56",
+    "25",
+    "26",
+    "27",
+    "38",
+    "45",
+    "46",
+    "49",
+    "51",
     "59",
-    "68",
+    "61",
+    "69",
     "71",
-    "73",
-    "76",
-    "81",
-    "93",
-    "97",
-    "98"
+    "84",
+    "86",
+    "89",
+    "91",
+    "94"
   ],
-  "letras": "ECPP",
+  "letras": "KNQY",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 160168200
+      "premio": 170005920
     },
     {
       "aciertos": 7,
       "ganadores": 0,
-      "premio": 2033640
+      "premio": 4204548
     },
     {
       "aciertos": 6,
-      "ganadores": 14,
-      "premio": 84735
+      "ganadores": 13,
+      "premio": 97413
     },
     {
       "aciertos": 5,
-      "ganadores": 122,
-      "premio": 2000
+      "ganadores": 78,
+      "premio": 1700
     }
   ],
   "proximo": {
-    "sorteo": 9797,
-    "fecha": "2026-12-15",
-    "pozo": 175500000
+    "sorteo": 9798,
+    "fecha": "2026-12-16",
+    "pozo": 188500000
   },
   "validado": false,
   "fuentes": [
     "A",
     "ciudad-nocturna"
   ],
-  "generado": "2026-12-15T07:30:16-03:00"
+  "generado": "2026-12-16T03:17:53-03:00"
 }

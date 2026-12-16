@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9797,
+  "fecha": "2026-12-15",
+  "numeros": [
+    "03",
+    "06",
+    "10",
+    "25",
+    "26",
+    "27",
+    "38",
+    "45",
+    "46",
+    "49",
+    "51",
+    "59",
+    "61",
+    "69",
+    "71",
+    "84",
+    "86",
+    "89",
+    "91",
+    "94"
+  ],
+  "letras": "KNQY",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 170005920
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 4204548
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 13,
+      "premio": 97413
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 78,
+      "premio": 1700
+    }
+  ],
+  "proximo": {
+    "sorteo": 9798,
+    "fecha": "2026-12-16",
+    "pozo": 188500000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-12-16T03:17:53-03:00"
+}

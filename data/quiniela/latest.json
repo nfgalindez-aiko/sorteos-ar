@@ -18,6 +18,24 @@
           "hora": "12:00",
           "cabeza": "1810",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "8024",
+          "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "8277",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "4791",
+          "validado": false
         }
       ]
     },
@@ -38,6 +56,24 @@
           "hora": "12:00",
           "cabeza": "3706",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "5071",
+          "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "8610",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "5777",
+          "validado": false
         }
       ]
     },
@@ -58,6 +94,24 @@
           "hora": "12:00",
           "cabeza": "8807",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "8644",
+          "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "9346",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "2794",
+          "validado": false
         }
       ]
     },
@@ -78,6 +132,24 @@
           "hora": "12:00",
           "cabeza": "3219",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "6527",
+          "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "5693",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "4772",
+          "validado": false
         }
       ]
     },
@@ -85,18 +157,18 @@
       "provincia": "uruguay",
       "nombre": "Montevideo (Uruguay)",
       "digitos": 3,
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-15",
       "turnos": [
         {
           "turno": "vespertina",
           "hora": "15:00",
-          "cabeza": "499",
+          "cabeza": "255",
           "validado": false
         },
         {
           "turno": "nocturna",
           "hora": "21:00",
-          "cabeza": "402",
+          "cabeza": "517",
           "validado": false
         }
       ]
@@ -118,6 +190,24 @@
           "hora": "12:00",
           "cabeza": "7516",
           "validado": false
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "1013",
+          "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "2404",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "5488",
+          "validado": false
         }
       ]
     },
@@ -138,9 +228,27 @@
           "hora": "12:00",
           "cabeza": "3919",
           "validado": false
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "2300",
+          "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "5110",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "6213",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-15T14:45:02-03:00"
+  "generado": "2026-12-16T03:17:53-03:00"
 }
