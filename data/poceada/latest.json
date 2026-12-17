@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9797,
-  "fecha": "2026-12-15",
+  "sorteo": 9798,
+  "fecha": "2026-12-16",
   "numeros": [
-    "03",
-    "06",
-    "10",
+    "07",
+    "08",
+    "09",
+    "15",
+    "22",
     "25",
-    "26",
-    "27",
-    "38",
-    "45",
-    "46",
-    "49",
-    "51",
-    "59",
-    "61",
+    "29",
+    "31",
+    "33",
+    "42",
+    "52",
+    "54",
+    "57",
+    "60",
+    "66",
+    "67",
     "69",
-    "71",
+    "81",
     "84",
-    "86",
-    "89",
-    "91",
-    "94"
+    "90"
   ],
-  "letras": "KNQY",
+  "letras": "OUKK",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 170005920
+      "premio": 181224366
     },
     {
       "aciertos": 7,
       "ganadores": 0,
-      "premio": 4204548
+      "premio": 6665328
     },
     {
       "aciertos": 6,
-      "ganadores": 13,
-      "premio": 97413
+      "ganadores": 23,
+      "premio": 62411
     },
     {
       "aciertos": 5,
-      "ganadores": 78,
-      "premio": 1700
+      "ganadores": 0,
+      "premio": 0
     }
   ],
   "proximo": {
-    "sorteo": 9798,
-    "fecha": "2026-12-16",
-    "pozo": 188500000
+    "sorteo": 9799,
+    "fecha": "2026-12-17",
+    "pozo": 204000000
   },
-  "validado": false,
+  "validado": true,
   "fuentes": [
     "A",
-    "ciudad-nocturna"
+    "ciudad-nocturna(A+B)"
   ],
-  "generado": "2026-12-16T03:17:53-03:00"
+  "generado": "2026-12-16T22:53:27-03:00"
 }
