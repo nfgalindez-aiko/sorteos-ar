@@ -67,6 +67,18 @@
         "A",
         "B"
       ]
+    },
+    {
+      "turno": "matutina",
+      "hora": "15:00",
+      "numeros": null,
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A",
+        "B"
+      ],
+      "conflicto": true
     }
   ],
   "validado": false,
@@ -74,5 +86,5 @@
     "A",
     "B"
   ],
-  "generado": "2026-12-18T14:57:26-03:00"
+  "generado": "2026-12-18T16:36:06-03:00"
 }

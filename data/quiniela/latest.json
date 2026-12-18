@@ -18,6 +18,12 @@
           "hora": "12:00",
           "cabeza": "6966",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "6039",
+          "validado": true
         }
       ]
     },
@@ -37,6 +43,12 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "7655",
+          "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "1882",
           "validado": true
         }
       ]
@@ -58,6 +70,12 @@
           "hora": "12:00",
           "cabeza": "1931",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "2198",
+          "validado": true
         }
       ]
     },
@@ -78,6 +96,12 @@
           "hora": "12:00",
           "cabeza": "1897",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": null,
+          "validado": false
         }
       ]
     },
@@ -85,18 +109,12 @@
       "provincia": "uruguay",
       "nombre": "Montevideo (Uruguay)",
       "digitos": 3,
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-18",
       "turnos": [
         {
           "turno": "vespertina",
           "hora": "15:00",
-          "cabeza": "915",
-          "validado": false
-        },
-        {
-          "turno": "nocturna",
-          "hora": "21:00",
-          "cabeza": "754",
+          "cabeza": "626",
           "validado": false
         }
       ]
@@ -118,6 +136,12 @@
           "hora": "12:00",
           "cabeza": "4692",
           "validado": false
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "4952",
+          "validado": false
         }
       ]
     },
@@ -138,9 +162,15 @@
           "hora": "12:00",
           "cabeza": "5251",
           "validado": false
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "1102",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-18T14:57:29-03:00"
+  "generado": "2026-12-18T16:36:08-03:00"
 }
