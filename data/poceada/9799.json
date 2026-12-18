@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9799,
+  "fecha": "2026-12-17",
+  "numeros": [
+    "05",
+    "13",
+    "22",
+    "27",
+    "38",
+    "40",
+    "44",
+    "53",
+    "54",
+    "59",
+    "61",
+    "62",
+    "67",
+    "76",
+    "82",
+    "88",
+    "89",
+    "92",
+    "95",
+    "96"
+  ],
+  "letras": "HNSX",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 191610996
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 8988732
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 6,
+      "premio": 225887
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 98,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9800,
+    "fecha": "2026-12-18",
+    "pozo": 215800000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-17T22:28:39-03:00"
+}

@@ -30,6 +30,12 @@
           "hora": "18:00",
           "cabeza": "8403",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "1395",
+          "validado": true
         }
       ]
     },
@@ -61,6 +67,12 @@
           "turno": "vespertina",
           "hora": "18:00",
           "cabeza": "1120",
+          "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "7734",
           "validado": true
         }
       ]
@@ -94,6 +106,12 @@
           "hora": "18:00",
           "cabeza": "7588",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "1196",
+          "validado": true
         }
       ]
     },
@@ -126,6 +144,12 @@
           "hora": "18:00",
           "cabeza": "6030",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "4960",
+          "validado": true
         }
       ]
     },
@@ -139,6 +163,12 @@
           "turno": "vespertina",
           "hora": "15:00",
           "cabeza": "915",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "754",
           "validado": false
         }
       ]
@@ -172,6 +202,12 @@
           "hora": "18:00",
           "cabeza": "9533",
           "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "5404",
+          "validado": false
         }
       ]
     },
@@ -204,9 +240,15 @@
           "hora": "18:00",
           "cabeza": "2408",
           "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "9593",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-17T19:02:30-03:00"
+  "generado": "2026-12-17T22:28:39-03:00"
 }
