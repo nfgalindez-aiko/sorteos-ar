@@ -136,7 +136,7 @@
         {
           "turno": "matutina",
           "hora": "15:00",
-          "cabeza": null,
+          "cabeza": "5128",
           "validado": false
         },
         {
@@ -250,5 +250,5 @@
       ]
     }
   ],
-  "generado": "2026-12-18T21:53:45-03:00"
+  "generado": "2026-12-19T00:13:42-03:00"
 }
