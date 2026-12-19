@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9799,
-  "fecha": "2026-12-17",
+  "sorteo": 9800,
+  "fecha": "2026-12-18",
   "numeros": [
-    "05",
-    "13",
-    "22",
-    "27",
-    "38",
-    "40",
+    "02",
+    "08",
+    "11",
+    "21",
+    "39",
+    "41",
     "44",
-    "53",
+    "47",
     "54",
-    "59",
-    "61",
-    "62",
-    "67",
-    "76",
+    "64",
+    "65",
+    "66",
+    "70",
+    "78",
     "82",
-    "88",
-    "89",
-    "92",
+    "83",
+    "87",
+    "93",
     "95",
-    "96"
+    "98"
   ],
-  "letras": "HNSX",
+  "letras": "CJTZ",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 191610996
+      "premio": 203879094
     },
     {
       "aciertos": 7,
       "ganadores": 0,
-      "premio": 8988732
+      "premio": 11674692
     },
     {
       "aciertos": 6,
-      "ganadores": 6,
-      "premio": 225887
+      "ganadores": 15,
+      "premio": 104454
     },
     {
       "aciertos": 5,
-      "ganadores": 98,
+      "ganadores": 127,
       "premio": 2000
     }
   ],
   "proximo": {
-    "sorteo": 9800,
-    "fecha": "2026-12-18",
-    "pozo": 215800000
+    "sorteo": 9801,
+    "fecha": "2026-12-19",
+    "pozo": 233200000
   },
   "validado": true,
   "fuentes": [
     "A",
     "ciudad-nocturna(A+B)"
   ],
-  "generado": "2026-12-17T22:28:39-03:00"
+  "generado": "2026-12-18T21:53:45-03:00"
 }

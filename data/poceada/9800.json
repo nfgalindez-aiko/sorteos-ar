@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9800,
+  "fecha": "2026-12-18",
+  "numeros": [
+    "02",
+    "08",
+    "11",
+    "21",
+    "39",
+    "41",
+    "44",
+    "47",
+    "54",
+    "64",
+    "65",
+    "66",
+    "70",
+    "78",
+    "82",
+    "83",
+    "87",
+    "93",
+    "95",
+    "98"
+  ],
+  "letras": "CJTZ",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 203879094
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 11674692
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 15,
+      "premio": 104454
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 127,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9801,
+    "fecha": "2026-12-19",
+    "pozo": 233200000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-18T21:53:45-03:00"
+}
