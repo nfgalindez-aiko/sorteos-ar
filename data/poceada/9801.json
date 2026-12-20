@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9801,
+  "fecha": "2026-12-19",
+  "numeros": [
+    "08",
+    "11",
+    "12",
+    "18",
+    "19",
+    "37",
+    "39",
+    "42",
+    "44",
+    "45",
+    "54",
+    "56",
+    "59",
+    "64",
+    "65",
+    "79",
+    "86",
+    "89",
+    "97",
+    "98"
+  ],
+  "letras": "LMTZ",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 218736654
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 1,
+      "premio": 14914800
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 15,
+      "premio": 128004
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 186,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9802,
+    "fecha": "2026-12-21",
+    "pozo": 240000000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-19T23:05:43-03:00"
+}
