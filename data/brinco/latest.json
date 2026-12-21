@@ -1,68 +1,68 @@
 {
   "juego": "brinco",
-  "sorteo": 1384,
-  "fecha": "2026-12-13",
+  "sorteo": 1385,
+  "fecha": "2026-12-20",
   "modalidades": {
     "tradicional": {
       "numeros": [
         6,
-        19,
-        21,
-        23,
+        9,
+        13,
         28,
-        31
+        31,
+        36
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 894227242
+          "premio": 942768494
         },
         {
           "aciertos": 5,
-          "ganadores": 6,
-          "premio": 1133709
+          "ganadores": 13,
+          "premio": 550184
         },
         {
           "aciertos": 4,
-          "ganadores": 338,
-          "premio": 6641
+          "ganadores": 374,
+          "premio": 6310
         },
         {
           "aciertos": 3,
-          "ganadores": 4799,
+          "ganadores": 5242,
           "premio": 1500
         }
       ]
     },
     "junior": {
       "numeros": [
-        3,
-        12,
+        10,
         14,
+        19,
+        20,
         22,
-        26,
-        31
+        39
       ],
       "premios": [
         {
           "aciertos": 5,
-          "ganadores": 10,
-          "premio": 3400062
+          "ganadores": 4,
+          "premio": 8937685
         }
       ]
     }
   },
   "pozo_extra": null,
   "proximo": {
-    "sorteo": 1385,
-    "fecha": "2026-12-20",
-    "pozo": 1000000000
+    "sorteo": 1386,
+    "fecha": "2026-12-27",
+    "pozo": 1050000000
   },
   "validado": true,
   "fuentes": [
     "A",
     "B"
   ],
-  "generado": "2026-12-14T02:30:48-03:00"
+  "generado": "2026-12-21T01:03:44-03:00"
 }
