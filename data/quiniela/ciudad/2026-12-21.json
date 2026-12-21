@@ -126,9 +126,10 @@
         "7044"
       ],
       "letras": "FGLZ",
-      "validado": false,
+      "validado": true,
       "fuentes": [
-        "A"
+        "A",
+        "B"
       ]
     }
   ],
@@ -137,5 +138,5 @@
     "A",
     "B"
   ],
-  "generado": "2026-12-21T18:24:47-03:00"
+  "generado": "2026-12-21T19:27:06-03:00"
 }
