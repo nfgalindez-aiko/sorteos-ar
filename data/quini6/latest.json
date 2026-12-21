@@ -78,13 +78,7 @@
         42,
         43
       ],
-      "premios": [
-        {
-          "aciertos": 5,
-          "ganadores": 47,
-          "premio": 63829
-        }
-      ]
+      "premios": []
     }
   },
   "pozo_extra": {
@@ -102,7 +96,8 @@
     "B"
   ],
   "premios_en_disputa": [
-    "modalidades.segunda.premios.4"
+    "modalidades.segunda.premios.4",
+    "modalidades.siempre_sale.premios.5"
   ],
-  "generado": "2026-12-21T01:03:43-03:00"
+  "generado": "2026-12-21T18:24:46-03:00"
 }

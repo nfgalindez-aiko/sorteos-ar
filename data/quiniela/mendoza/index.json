@@ -3,6 +3,11 @@
   "provincia": "mendoza",
   "fechas": [
     {
+      "fecha": "2026-12-21",
+      "turnos": 4,
+      "validado": false
+    },
+    {
       "fecha": "2026-12-19",
       "turnos": 5,
       "validado": false
@@ -296,12 +301,7 @@
       "fecha": "2026-10-12",
       "turnos": 5,
       "validado": false
-    },
-    {
-      "fecha": "2026-10-10",
-      "turnos": 5,
-      "validado": false
     }
   ],
-  "generado": "2026-12-19T23:05:42-03:00"
+  "generado": "2026-12-21T18:24:52-03:00"
 }
