@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9803,
+  "fecha": "2026-12-22",
+  "numeros": [
+    "10",
+    "14",
+    "20",
+    "24",
+    "29",
+    "38",
+    "46",
+    "47",
+    "49",
+    "53",
+    "59",
+    "61",
+    "65",
+    "73",
+    "77",
+    "84",
+    "86",
+    "89",
+    "93",
+    "97"
+  ],
+  "letras": "LRTX",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 239751996
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 2407536
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 9,
+      "premio": 156044
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 91,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9804,
+    "fecha": "2026-12-23",
+    "pozo": 258000000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-12-23T01:08:13-03:00"
+}

@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9802,
-  "fecha": "2026-12-21",
+  "sorteo": 9803,
+  "fecha": "2026-12-22",
   "numeros": [
-    "05",
+    "10",
     "14",
-    "18",
-    "19",
-    "21",
-    "26",
-    "30",
-    "44",
-    "48",
-    "50",
-    "52",
-    "55",
-    "57",
-    "67",
-    "71",
-    "75",
-    "76",
-    "82",
-    "91",
-    "92"
+    "20",
+    "24",
+    "29",
+    "38",
+    "46",
+    "47",
+    "49",
+    "53",
+    "59",
+    "61",
+    "65",
+    "73",
+    "77",
+    "84",
+    "86",
+    "89",
+    "93",
+    "97"
   ],
-  "letras": "EDKN",
+  "letras": "LRTX",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 228891840
+      "premio": 239751996
     },
     {
       "aciertos": 7,
-      "ganadores": 1,
-      "premio": 2355048
+      "ganadores": 0,
+      "premio": 2407536
     },
     {
       "aciertos": 6,
-      "ganadores": 19,
-      "premio": 72304
+      "ganadores": 9,
+      "premio": 156044
     },
     {
       "aciertos": 5,
-      "ganadores": 160,
+      "ganadores": 91,
       "premio": 2000
     }
   ],
   "proximo": {
-    "sorteo": 9803,
-    "fecha": "2026-12-22",
-    "pozo": 244300000
+    "sorteo": 9804,
+    "fecha": "2026-12-23",
+    "pozo": 258000000
   },
   "validado": false,
   "fuentes": [
     "A",
     "ciudad-nocturna"
   ],
-  "generado": "2026-12-21T23:47:20-03:00"
+  "generado": "2026-12-23T01:08:13-03:00"
 }
