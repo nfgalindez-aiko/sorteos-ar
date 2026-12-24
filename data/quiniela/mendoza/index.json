@@ -4,7 +4,7 @@
   "fechas": [
     {
       "fecha": "2026-12-23",
-      "turnos": 4,
+      "turnos": 5,
       "validado": false
     },
     {
@@ -303,5 +303,5 @@
       "validado": false
     }
   ],
-  "generado": "2026-12-23T20:48:02-03:00"
+  "generado": "2026-12-24T01:15:08-03:00"
 }

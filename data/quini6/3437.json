@@ -1,0 +1,113 @@
+{
+  "juego": "quini6",
+  "sorteo": 3437,
+  "fecha": "2026-12-23",
+  "modalidades": {
+    "tradicional": {
+      "numeros": [
+        2,
+        6,
+        14,
+        23,
+        36,
+        40
+      ],
+      "premios": [
+        {
+          "aciertos": 6,
+          "ganadores": 0,
+          "premio": 4175183804
+        },
+        {
+          "aciertos": 5,
+          "ganadores": 55,
+          "premio": 883781
+        },
+        {
+          "aciertos": 4,
+          "ganadores": 1967,
+          "premio": 7413
+        }
+      ]
+    },
+    "segunda": {
+      "numeros": [
+        7,
+        9,
+        18,
+        25,
+        29,
+        44
+      ],
+      "premios": [
+        {
+          "aciertos": 6,
+          "ganadores": 0,
+          "premio": 2744960
+        },
+        {
+          "aciertos": 5,
+          "ganadores": 36,
+          "premio": 1350222
+        },
+        {
+          "aciertos": 4,
+          "ganadores": 2440,
+          "premio": 6510
+        }
+      ]
+    },
+    "revancha": {
+      "numeros": [
+        2,
+        4,
+        9,
+        10,
+        20,
+        38
+      ],
+      "premios": [
+        {
+          "aciertos": 6,
+          "ganadores": 1,
+          "premio": 3050435074
+        }
+      ]
+    },
+    "siempre_sale": {
+      "numeros": [
+        0,
+        2,
+        9,
+        15,
+        37,
+        40
+      ],
+      "premios": [
+        {
+          "aciertos": 5,
+          "ganadores": 20,
+          "premio": 21778389
+        }
+      ]
+    }
+  },
+  "pozo_extra": {
+    "ganadores": 1306,
+    "premio": 153139
+  },
+  "proximo": {
+    "sorteo": 3438,
+    "fecha": "2026-12-27",
+    "pozo": 9400000000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "B"
+  ],
+  "pozos_en_disputa": [
+    "modalidades.segunda.premios.6"
+  ],
+  "generado": "2026-12-24T01:15:04-03:00"
+}

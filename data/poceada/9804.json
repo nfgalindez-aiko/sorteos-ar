@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9804,
+  "fecha": "2026-12-23",
+  "numeros": [
+    "08",
+    "16",
+    "22",
+    "24",
+    "31",
+    "40",
+    "41",
+    "46",
+    "47",
+    "51",
+    "56",
+    "62",
+    "69",
+    "80",
+    "85",
+    "86",
+    "90",
+    "93",
+    "94",
+    "97"
+  ],
+  "letras": "JLPW",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 252937608
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 5285412
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 4,
+      "premio": 419690
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 121,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9805,
+    "fecha": "2026-12-24",
+    "pozo": 277100000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-12-24T01:15:09-03:00"
+}
