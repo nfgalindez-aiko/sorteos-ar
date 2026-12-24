@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9804,
-  "fecha": "2026-12-23",
+  "sorteo": 9805,
+  "fecha": "2026-12-24",
   "numeros": [
-    "08",
+    "07",
     "16",
-    "22",
+    "17",
+    "18",
+    "23",
     "24",
+    "27",
+    "29",
     "31",
+    "34",
     "40",
     "41",
+    "43",
+    "44",
     "46",
-    "47",
-    "51",
-    "56",
-    "62",
-    "69",
-    "80",
-    "85",
-    "86",
-    "90",
-    "93",
+    "74",
+    "81",
+    "84",
     "94",
-    "97"
+    "96"
   ],
-  "letras": "JLPW",
+  "letras": "IDDG",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 252937608
+      "premio": 261917970
     },
     {
       "aciertos": 7,
       "ganadores": 0,
-      "premio": 5285412
+      "premio": 7369272
     },
     {
       "aciertos": 6,
-      "ganadores": 4,
-      "premio": 419690
+      "ganadores": 12,
+      "premio": 101299
     },
     {
       "aciertos": 5,
-      "ganadores": 121,
+      "ganadores": 136,
       "premio": 2000
     }
   ],
   "proximo": {
-    "sorteo": 9805,
-    "fecha": "2026-12-24",
-    "pozo": 277100000
+    "sorteo": 9806,
+    "fecha": "2026-12-25",
+    "pozo": 283000000
   },
-  "validado": false,
+  "validado": true,
   "fuentes": [
     "A",
-    "ciudad-nocturna"
+    "ciudad-nocturna(A+B)"
   ],
-  "generado": "2026-12-24T01:15:09-03:00"
+  "generado": "2026-12-24T16:21:15-03:00"
 }

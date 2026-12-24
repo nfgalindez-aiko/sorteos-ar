@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9805,
+  "fecha": "2026-12-24",
+  "numeros": [
+    "07",
+    "16",
+    "17",
+    "18",
+    "23",
+    "24",
+    "27",
+    "29",
+    "31",
+    "34",
+    "40",
+    "41",
+    "43",
+    "44",
+    "46",
+    "74",
+    "81",
+    "84",
+    "94",
+    "96"
+  ],
+  "letras": "IDDG",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 261917970
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 7369272
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 12,
+      "premio": 101299
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 136,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9806,
+    "fecha": "2026-12-25",
+    "pozo": 283000000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-24T16:21:15-03:00"
+}
