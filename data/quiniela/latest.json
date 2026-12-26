@@ -18,6 +18,12 @@
           "hora": "12:00",
           "cabeza": "1854",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "4828",
+          "validado": true
         }
       ]
     },
@@ -37,6 +43,12 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "9001",
+          "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "0050",
           "validado": true
         }
       ]
@@ -58,6 +70,12 @@
           "hora": "12:00",
           "cabeza": "7338",
           "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "8468",
+          "validado": true
         }
       ]
     },
@@ -77,6 +95,12 @@
           "turno": "primera",
           "hora": "12:00",
           "cabeza": "6367",
+          "validado": true
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "1488",
           "validado": true
         }
       ]
@@ -112,6 +136,12 @@
           "hora": "12:00",
           "cabeza": "9106",
           "validado": false
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "8115",
+          "validado": false
         }
       ]
     },
@@ -132,9 +162,15 @@
           "hora": "12:00",
           "cabeza": "8484",
           "validado": false
+        },
+        {
+          "turno": "matutina",
+          "hora": "15:00",
+          "cabeza": "5835",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-26T14:54:31-03:00"
+  "generado": "2026-12-26T16:19:33-03:00"
 }
