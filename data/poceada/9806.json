@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9806,
+  "fecha": "2026-12-26",
+  "numeros": [
+    "00",
+    "01",
+    "05",
+    "15",
+    "17",
+    "21",
+    "33",
+    "36",
+    "37",
+    "51",
+    "59",
+    "63",
+    "65",
+    "68",
+    "85",
+    "88",
+    "89",
+    "90",
+    "97",
+    "98"
+  ],
+  "letras": "ICDY",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 276654840
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 10525032
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 16,
+      "premio": 115054
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 159,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9807,
+    "fecha": "2026-12-28",
+    "pozo": 307900000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-26T21:58:34-03:00"
+}

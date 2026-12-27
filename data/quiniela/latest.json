@@ -29,7 +29,13 @@
           "turno": "vespertina",
           "hora": "18:00",
           "cabeza": "3233",
-          "validado": false
+          "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "4959",
+          "validado": true
         }
       ]
     },
@@ -61,7 +67,13 @@
           "turno": "vespertina",
           "hora": "18:00",
           "cabeza": "1321",
-          "validado": false
+          "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "4893",
+          "validado": true
         }
       ]
     },
@@ -93,7 +105,13 @@
           "turno": "vespertina",
           "hora": "18:00",
           "cabeza": "8153",
-          "validado": false
+          "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "4838",
+          "validado": true
         }
       ]
     },
@@ -125,7 +143,13 @@
           "turno": "vespertina",
           "hora": "18:00",
           "cabeza": "7926",
-          "validado": false
+          "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "3293",
+          "validado": true
         }
       ]
     },
@@ -133,12 +157,12 @@
       "provincia": "uruguay",
       "nombre": "Montevideo (Uruguay)",
       "digitos": 3,
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-26",
       "turnos": [
         {
-          "turno": "vespertina",
-          "hora": "15:00",
-          "cabeza": "849",
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "766",
           "validado": false
         }
       ]
@@ -172,6 +196,12 @@
           "hora": "18:00",
           "cabeza": "8561",
           "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "4495",
+          "validado": false
         }
       ]
     },
@@ -204,9 +234,15 @@
           "hora": "18:00",
           "cabeza": "6544",
           "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "5105",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-26T18:18:13-03:00"
+  "generado": "2026-12-26T21:58:33-03:00"
 }
