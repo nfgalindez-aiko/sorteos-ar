@@ -1,108 +1,114 @@
 {
   "juego": "lotoplus",
-  "sorteo": 3946,
-  "fecha": "2026-12-23",
+  "sorteo": 3947,
+  "fecha": "2026-12-26",
   "modalidades": {
     "tradicional": {
       "numeros": [
-        10,
-        13,
-        18,
-        26,
-        38,
-        43
-      ],
-      "premios": [
-        {
-          "aciertos": 6,
-          "ganadores": 0,
-          "premio": 5183287943
-        },
-        {
-          "aciertos": 5,
-          "ganadores": 4,
-          "premio": 4690134
-        },
-        {
-          "aciertos": 4,
-          "ganadores": 269,
-          "premio": 13948
-        }
-      ]
-    },
-    "match": {
-      "numeros": [
-        4,
-        10,
-        11,
-        29,
+        14,
+        19,
+        25,
+        33,
         37,
-        44
-      ],
-      "premios": [
-        {
-          "aciertos": 6,
-          "ganadores": 0,
-          "premio": 3051188570
-        },
-        {
-          "aciertos": 5,
-          "ganadores": 7,
-          "premio": 2680077
-        },
-        {
-          "aciertos": 4,
-          "ganadores": 239,
-          "premio": 15699
-        }
-      ]
-    },
-    "desquite": {
-      "numeros": [
-        0,
-        8,
-        20,
-        27,
-        31,
         40
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 387408830
+          "premio": 5227338830
+        },
+        {
+          "aciertos": 5,
+          "ganadores": 1,
+          "premio": 19734521
+        },
+        {
+          "aciertos": 4,
+          "ganadores": 343,
+          "premio": 11507
+        }
+      ]
+    },
+    "match": {
+      "numeros": [
+        0,
+        14,
+        15,
+        31,
+        37,
+        45
+      ],
+      "premios": [
+        {
+          "aciertos": 6,
+          "ganadores": 0,
+          "premio": 3095239457
+        },
+        {
+          "aciertos": 5,
+          "ganadores": 2,
+          "premio": 9867260
+        },
+        {
+          "aciertos": 4,
+          "ganadores": 126,
+          "premio": 31324
+        }
+      ]
+    },
+    "desquite": {
+      "numeros": [
+        0,
+        20,
+        22,
+        33,
+        42,
+        44
+      ],
+      "premios": [
+        {
+          "aciertos": 6,
+          "ganadores": 1,
+          "premio": 430702085
         }
       ]
     },
     "sale_o_sale": {
       "numeros": [
-        1,
-        10,
+        3,
+        7,
+        14,
+        16,
         18,
-        31,
-        32,
-        33
+        23
       ],
       "premios": [
         {
           "aciertos": 5,
-          "ganadores": 6,
-          "premio": 8053767
+          "ganadores": 24,
+          "premio": 2117972
         }
       ]
     }
   },
-  "numero_plus": 3,
+  "numero_plus": 4,
   "pozo_extra": null,
   "proximo": {
-    "sorteo": 3947,
-    "fecha": "2026-12-26",
-    "pozo": 26202000000
+    "sorteo": 3948,
+    "fecha": "2026-12-30",
+    "pozo": 25321000000
   },
   "validado": true,
   "fuentes": [
     "A",
     "B"
   ],
-  "generado": "2026-12-24T01:15:05-03:00"
+  "premios_incompletos": [
+    "modalidades.match.premios.5",
+    "modalidades.match.premios.4",
+    "modalidades.tradicional.premios.5",
+    "modalidades.tradicional.premios.4"
+  ],
+  "generado": "2026-12-27T00:35:58-03:00"
 }
