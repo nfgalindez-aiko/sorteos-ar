@@ -1,0 +1,102 @@
+{
+  "juego": "quiniela",
+  "provincia": "cordoba",
+  "nombre": "Córdoba",
+  "digitos": 4,
+  "fecha": "2026-12-28",
+  "turnos": [
+    {
+      "turno": "previa",
+      "hora": "10:15",
+      "numeros": [
+        "5080",
+        "1847",
+        "5088",
+        "6682",
+        "0301",
+        "6543",
+        "9341",
+        "6154",
+        "8772",
+        "9455",
+        "9338",
+        "6455",
+        "5550",
+        "0105",
+        "7013",
+        "6960",
+        "5360",
+        "4559",
+        "0614",
+        "4852"
+      ],
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A"
+      ]
+    },
+    {
+      "turno": "primera",
+      "hora": "12:00",
+      "numeros": null,
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A",
+        "B"
+      ],
+      "conflicto": true
+    },
+    {
+      "turno": "matutina",
+      "hora": "15:00",
+      "numeros": null,
+      "letras": null,
+      "validado": false,
+      "fuentes": [
+        "A",
+        "B"
+      ],
+      "conflicto": true
+    },
+    {
+      "turno": "vespertina",
+      "hora": "18:00",
+      "numeros": [
+        "0186",
+        "6655",
+        "0533",
+        "8384",
+        "1564",
+        "4046",
+        "5986",
+        "7059",
+        "8151",
+        "5402",
+        "1015",
+        "5690",
+        "8082",
+        "4341",
+        "5028",
+        "4183",
+        "7719",
+        "2780",
+        "6151",
+        "5739"
+      ],
+      "letras": null,
+      "validado": true,
+      "fuentes": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "validado": false,
+  "fuentes": [
+    "A",
+    "B"
+  ],
+  "generado": "2026-12-28T20:09:50-03:00"
+}
