@@ -30,6 +30,12 @@
           "hora": "18:00",
           "cabeza": "7034",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "0883",
+          "validado": false
         }
       ]
     },
@@ -62,6 +68,12 @@
           "hora": "18:00",
           "cabeza": "4238",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "8795",
+          "validado": false
         }
       ]
     },
@@ -94,6 +106,12 @@
           "hora": "18:00",
           "cabeza": "1624",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "6880",
+          "validado": false
         }
       ]
     },
@@ -112,13 +130,13 @@
         {
           "turno": "primera",
           "hora": "12:00",
-          "cabeza": null,
+          "cabeza": "2234",
           "validado": false
         },
         {
           "turno": "matutina",
           "hora": "15:00",
-          "cabeza": null,
+          "cabeza": "0093",
           "validado": false
         },
         {
@@ -126,6 +144,12 @@
           "hora": "18:00",
           "cabeza": "0186",
           "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "7362",
+          "validado": false
         }
       ]
     },
@@ -139,6 +163,12 @@
           "turno": "vespertina",
           "hora": "15:00",
           "cabeza": "475",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "488",
           "validado": false
         }
       ]
@@ -172,6 +202,12 @@
           "hora": "18:00",
           "cabeza": "3894",
           "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "7930",
+          "validado": false
         }
       ]
     },
@@ -204,9 +240,15 @@
           "hora": "18:00",
           "cabeza": "0423",
           "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "9753",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-28T20:09:52-03:00"
+  "generado": "2026-12-29T01:38:10-03:00"
 }

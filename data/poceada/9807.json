@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9807,
+  "fecha": "2026-12-28",
+  "numeros": [
+    "02",
+    "04",
+    "12",
+    "14",
+    "20",
+    "23",
+    "26",
+    "29",
+    "34",
+    "37",
+    "41",
+    "43",
+    "47",
+    "60",
+    "63",
+    "73",
+    "76",
+    "77",
+    "83",
+    "84"
+  ],
+  "letras": "JRSX",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 288547800
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 0,
+      "premio": 13219200
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 22,
+      "premio": 71438
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 193,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9808,
+    "fecha": "2026-12-29",
+    "pozo": 319500000
+  },
+  "validado": false,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna"
+  ],
+  "generado": "2026-12-29T01:38:10-03:00"
+}
