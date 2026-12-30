@@ -2,6 +2,11 @@
   "juego": "poceada",
   "sorteos": [
     {
+      "sorteo": 9808,
+      "fecha": "2026-12-29",
+      "validado": true
+    },
+    {
       "sorteo": 9807,
       "fecha": "2026-12-28",
       "validado": false
@@ -482,5 +487,5 @@
       "validado": false
     }
   ],
-  "generado": "2026-12-29T01:38:10-03:00"
+  "generado": "2026-12-29T22:37:05-03:00"
 }

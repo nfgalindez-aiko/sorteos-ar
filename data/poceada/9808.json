@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9808,
+  "fecha": "2026-12-29",
+  "numeros": [
+    "01",
+    "02",
+    "14",
+    "16",
+    "17",
+    "19",
+    "20",
+    "22",
+    "25",
+    "27",
+    "31",
+    "35",
+    "37",
+    "43",
+    "53",
+    "54",
+    "61",
+    "85",
+    "95",
+    "99"
+  ],
+  "letras": "FPWY",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 301265556
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 2,
+      "premio": 8016084
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 38,
+      "premio": 43182
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 308,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9809,
+    "fecha": "2026-12-30",
+    "pozo": 319700000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-29T22:37:05-03:00"
+}

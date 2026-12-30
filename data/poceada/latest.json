@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9807,
-  "fecha": "2026-12-28",
+  "sorteo": 9808,
+  "fecha": "2026-12-29",
   "numeros": [
+    "01",
     "02",
-    "04",
-    "12",
     "14",
+    "16",
+    "17",
+    "19",
     "20",
-    "23",
-    "26",
-    "29",
-    "34",
+    "22",
+    "25",
+    "27",
+    "31",
+    "35",
     "37",
-    "41",
     "43",
-    "47",
-    "60",
-    "63",
-    "73",
-    "76",
-    "77",
-    "83",
-    "84"
+    "53",
+    "54",
+    "61",
+    "85",
+    "95",
+    "99"
   ],
-  "letras": "JRSX",
+  "letras": "FPWY",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 288547800
+      "premio": 301265556
     },
     {
       "aciertos": 7,
-      "ganadores": 0,
-      "premio": 13219200
+      "ganadores": 2,
+      "premio": 8016084
     },
     {
       "aciertos": 6,
-      "ganadores": 22,
-      "premio": 71438
+      "ganadores": 38,
+      "premio": 43182
     },
     {
       "aciertos": 5,
-      "ganadores": 193,
+      "ganadores": 308,
       "premio": 2000
     }
   ],
   "proximo": {
-    "sorteo": 9808,
-    "fecha": "2026-12-29",
-    "pozo": 319500000
+    "sorteo": 9809,
+    "fecha": "2026-12-30",
+    "pozo": 319700000
   },
-  "validado": false,
+  "validado": true,
   "fuentes": [
     "A",
-    "ciudad-nocturna"
+    "ciudad-nocturna(A+B)"
   ],
-  "generado": "2026-12-29T01:38:10-03:00"
+  "generado": "2026-12-29T22:37:05-03:00"
 }
