@@ -1,0 +1,110 @@
+{
+  "juego": "quini6",
+  "sorteo": 3439,
+  "fecha": "2026-12-30",
+  "modalidades": {
+    "tradicional": {
+      "numeros": [
+        9,
+        11,
+        20,
+        26,
+        33,
+        38
+      ],
+      "premios": [
+        {
+          "aciertos": 6,
+          "ganadores": 0,
+          "premio": 4830177845
+        },
+        {
+          "aciertos": 5,
+          "ganadores": 37,
+          "premio": 1379201
+        },
+        {
+          "aciertos": 4,
+          "ganadores": 1869,
+          "premio": 8191
+        }
+      ]
+    },
+    "segunda": {
+      "numeros": [
+        3,
+        5,
+        10,
+        14,
+        16,
+        41
+      ],
+      "premios": [
+        {
+          "aciertos": 6,
+          "ganadores": 0,
+          "premio": 3398995001
+        },
+        {
+          "aciertos": 5,
+          "ganadores": 38,
+          "premio": 1342907
+        },
+        {
+          "aciertos": 4,
+          "ganadores": 2050,
+          "premio": 7467
+        }
+      ]
+    },
+    "revancha": {
+      "numeros": [
+        8,
+        10,
+        23,
+        31,
+        33,
+        40
+      ],
+      "premios": [
+        {
+          "aciertos": 6,
+          "ganadores": 0,
+          "premio": 1179196920
+        }
+      ]
+    },
+    "siempre_sale": {
+      "numeros": [
+        4,
+        22,
+        25,
+        36,
+        38,
+        42
+      ],
+      "premios": [
+        {
+          "aciertos": 5,
+          "ganadores": 18,
+          "premio": 25421094
+        }
+      ]
+    }
+  },
+  "pozo_extra": {
+    "ganadores": 1621,
+    "premio": 123380
+  },
+  "proximo": {
+    "sorteo": 3440,
+    "fecha": "2027-01-03",
+    "pozo": 11700000000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "B"
+  ],
+  "generado": "2026-12-30T21:57:51-03:00"
+}

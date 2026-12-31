@@ -24,6 +24,18 @@
           "hora": "15:00",
           "cabeza": "3396",
           "validado": true
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "4820",
+          "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "3825",
+          "validado": true
         }
       ]
     },
@@ -49,6 +61,18 @@
           "turno": "matutina",
           "hora": "15:00",
           "cabeza": "9003",
+          "validado": true
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "2192",
+          "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "9283",
           "validado": true
         }
       ]
@@ -76,6 +100,12 @@
           "hora": "15:00",
           "cabeza": "9388",
           "validado": true
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "0267",
+          "validado": true
         }
       ]
     },
@@ -102,6 +132,18 @@
           "hora": "15:00",
           "cabeza": "9808",
           "validado": true
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "1495",
+          "validado": true
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "3559",
+          "validado": true
         }
       ]
     },
@@ -115,6 +157,12 @@
           "turno": "vespertina",
           "hora": "15:00",
           "cabeza": "687",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "597",
           "validado": false
         }
       ]
@@ -142,6 +190,18 @@
           "hora": "15:00",
           "cabeza": "0117",
           "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "7971",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "7182",
+          "validado": false
         }
       ]
     },
@@ -168,9 +228,21 @@
           "hora": "15:00",
           "cabeza": "4352",
           "validado": false
+        },
+        {
+          "turno": "vespertina",
+          "hora": "18:00",
+          "cabeza": "3359",
+          "validado": false
+        },
+        {
+          "turno": "nocturna",
+          "hora": "21:00",
+          "cabeza": "5088",
+          "validado": false
         }
       ]
     }
   ],
-  "generado": "2026-12-30T17:00:17-03:00"
+  "generado": "2026-12-30T21:57:55-03:00"
 }

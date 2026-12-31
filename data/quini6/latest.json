@@ -1,110 +1,110 @@
 {
   "juego": "quini6",
-  "sorteo": 3438,
-  "fecha": "2026-12-27",
+  "sorteo": 3439,
+  "fecha": "2026-12-30",
   "modalidades": {
     "tradicional": {
       "numeros": [
-        2,
+        9,
+        11,
         20,
-        24,
-        28,
-        32,
-        39
+        26,
+        33,
+        38
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 4509831942
+          "premio": 4830177845
         },
         {
           "aciertos": 5,
-          "ganadores": 29,
-          "premio": 1816126
+          "ganadores": 37,
+          "premio": 1379201
         },
         {
           "aciertos": 4,
-          "ganadores": 1564,
-          "premio": 10102
+          "ganadores": 1869,
+          "premio": 8191
         }
       ]
     },
     "segunda": {
       "numeros": [
-        1,
-        9,
-        17,
-        31,
-        32,
-        37
+        3,
+        5,
+        10,
+        14,
+        16,
+        41
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 3078649098
+          "premio": 3398995001
         },
         {
           "aciertos": 5,
-          "ganadores": 14,
-          "premio": 3761976
+          "ganadores": 38,
+          "premio": 1342907
         },
         {
           "aciertos": 4,
-          "ganadores": 1681,
-          "premio": 9399
+          "ganadores": 2050,
+          "premio": 7467
         }
       ]
     },
     "revancha": {
       "numeros": [
-        11,
-        14,
-        15,
-        16,
-        34,
-        45
+        8,
+        10,
+        23,
+        31,
+        33,
+        40
       ],
       "premios": [
         {
           "aciertos": 6,
           "ganadores": 0,
-          "premio": 800000000
+          "premio": 1179196920
         }
       ]
     },
     "siempre_sale": {
       "numeros": [
-        3,
-        9,
-        18,
-        26,
+        4,
+        22,
+        25,
         36,
-        44
+        38,
+        42
       ],
       "premios": [
         {
           "aciertos": 5,
-          "ganadores": 62,
-          "premio": 7610723
+          "ganadores": 18,
+          "premio": 25421094
         }
       ]
     }
   },
   "pozo_extra": {
-    "ganadores": 1827,
-    "premio": 109469
+    "ganadores": 1621,
+    "premio": 123380
   },
   "proximo": {
-    "sorteo": 3439,
-    "fecha": "2026-12-30",
-    "pozo": 9900000000
+    "sorteo": 3440,
+    "fecha": "2027-01-03",
+    "pozo": 11700000000
   },
   "validado": true,
   "fuentes": [
     "A",
     "B"
   ],
-  "generado": "2026-12-28T01:53:31-03:00"
+  "generado": "2026-12-30T21:57:51-03:00"
 }

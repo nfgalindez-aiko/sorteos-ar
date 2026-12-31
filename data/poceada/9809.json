@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9809,
+  "fecha": "2026-12-30",
+  "numeros": [
+    "03",
+    "07",
+    "12",
+    "20",
+    "25",
+    "28",
+    "32",
+    "36",
+    "37",
+    "40",
+    "59",
+    "61",
+    "71",
+    "75",
+    "76",
+    "77",
+    "84",
+    "92",
+    "94",
+    "99"
+  ],
+  "letras": "ELRT",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 314869992
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 1,
+      "premio": 3002184
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 17,
+      "premio": 103016
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 181,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9810,
+    "fecha": "2026-12-31",
+    "pozo": 334600000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-30T21:57:55-03:00"
+}

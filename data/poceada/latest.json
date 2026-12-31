@@ -1,61 +1,61 @@
 {
   "juego": "poceada",
-  "sorteo": 9808,
-  "fecha": "2026-12-29",
+  "sorteo": 9809,
+  "fecha": "2026-12-30",
   "numeros": [
-    "01",
-    "02",
-    "14",
-    "16",
-    "17",
-    "19",
+    "03",
+    "07",
+    "12",
     "20",
-    "22",
     "25",
-    "27",
-    "31",
-    "35",
+    "28",
+    "32",
+    "36",
     "37",
-    "43",
-    "53",
-    "54",
+    "40",
+    "59",
     "61",
-    "85",
-    "95",
+    "71",
+    "75",
+    "76",
+    "77",
+    "84",
+    "92",
+    "94",
     "99"
   ],
-  "letras": "FPWY",
+  "letras": "ELRT",
   "premios": [
     {
       "aciertos": 8,
       "ganadores": 0,
-      "premio": 301265556
+      "premio": 314869992
     },
     {
       "aciertos": 7,
-      "ganadores": 2,
-      "premio": 8016084
+      "ganadores": 1,
+      "premio": 3002184
     },
     {
       "aciertos": 6,
-      "ganadores": 38,
-      "premio": 43182
+      "ganadores": 17,
+      "premio": 103016
     },
     {
       "aciertos": 5,
-      "ganadores": 308,
+      "ganadores": 181,
       "premio": 2000
     }
   ],
   "proximo": {
-    "sorteo": 9809,
-    "fecha": "2026-12-30",
-    "pozo": 319700000
+    "sorteo": 9810,
+    "fecha": "2026-12-31",
+    "pozo": 334600000
   },
   "validado": true,
   "fuentes": [
     "A",
     "ciudad-nocturna(A+B)"
   ],
-  "generado": "2026-12-29T22:37:05-03:00"
+  "generado": "2026-12-30T21:57:55-03:00"
 }
