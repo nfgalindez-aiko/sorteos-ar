@@ -1,0 +1,61 @@
+{
+  "juego": "poceada",
+  "sorteo": 9810,
+  "fecha": "2026-12-31",
+  "numeros": [
+    "05",
+    "14",
+    "15",
+    "18",
+    "26",
+    "27",
+    "30",
+    "31",
+    "48",
+    "54",
+    "59",
+    "63",
+    "68",
+    "71",
+    "72",
+    "75",
+    "79",
+    "95",
+    "97",
+    "99"
+  ],
+  "letras": "AKLS",
+  "premios": [
+    {
+      "aciertos": 8,
+      "ganadores": 0,
+      "premio": 324628440
+    },
+    {
+      "aciertos": 7,
+      "ganadores": 1,
+      "premio": 2251908
+    },
+    {
+      "aciertos": 6,
+      "ganadores": 22,
+      "premio": 59710
+    },
+    {
+      "aciertos": 5,
+      "ganadores": 147,
+      "premio": 2000
+    }
+  ],
+  "proximo": {
+    "sorteo": 9811,
+    "fecha": "2027-01-01",
+    "pozo": 339400000
+  },
+  "validado": true,
+  "fuentes": [
+    "A",
+    "ciudad-nocturna(A+B)"
+  ],
+  "generado": "2026-12-31T17:22:17-03:00"
+}
